@@ -1,0 +1,2630 @@
+{
+  "logs": [
+    {
+      "key": "espn_1",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892871",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 142754,
+      "sha256": "043a7bfeff494441d765cae884f58b4d89468197a9a32c9e9763b70c546c435e"
+    },
+    {
+      "key": "espn_2",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892872",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 139984,
+      "sha256": "752c3571b8b2fc95fe631d5fce8b2700f83de45ccb5fec431587958e07e76642"
+    },
+    {
+      "key": "espn_3",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892873",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 139564,
+      "sha256": "2d409117997f23c1184d03ad9e89126882388895818b9132178c45b242281924"
+    },
+    {
+      "key": "espn_4",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892874",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 157519,
+      "sha256": "f5e592da126d31f80e61f38a1d2268fe798e7c12fa44842e85eb899f8210117c"
+    },
+    {
+      "key": "espn_5",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892875",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 143674,
+      "sha256": "c6ed034701607605f3ff997744d0e0b1fd7f6c41a02c5eef607865201d13a2d1"
+    },
+    {
+      "key": "espn_6",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892876",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 157225,
+      "sha256": "6d40f17ddedff22ba1cfda638b731afb3bf32d23c2d084a53f0ff3a7038921a9"
+    },
+    {
+      "key": "oddy_1",
+      "url": "https://getoddy.com/nhl/games/sharks-penguins-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 33301,
+      "sha256": "bcfd3aafd749f3ebc96d191ca4d5615a9d3be00f385c2fc737502aef37f18b21"
+    },
+    {
+      "key": "oddy_2",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 33262,
+      "sha256": "e0cb934d706bd2a754155e44a16c7d94299521a1201a77b39e2a8dbb2afa28ab"
+    },
+    {
+      "key": "oddy_3",
+      "url": "https://getoddy.com/nhl/games/senators-canadiens-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 33149,
+      "sha256": "e4a0ca65d64c032ce2f448ec9fabb23f61897cc22456dbc5deb21f2e1e0810bb"
+    },
+    {
+      "key": "oddy_4",
+      "url": "https://getoddy.com/nhl/games/oilers-blackhawks-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 33291,
+      "sha256": "9bf59db9774f203fc6d81c6780a837d3df960f16b3b6c1fe6d1c27f5ddf6cff4"
+    },
+    {
+      "key": "oddy_5",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 32954,
+      "sha256": "f15386379531d95e0cff02cca782ccbeb4150f98a07eda7618d9836dd64be6f3"
+    },
+    {
+      "key": "oddy_6",
+      "url": "https://getoddy.com/nhl/games/sabres-kraken-2026-12-06",
+      "fetchedAt": "2026-12-06T03:34:29Z",
+      "status": 200,
+      "bytes": 32962,
+      "sha256": "3981bbf7f9d707a70c30afb2a79839a023c9f4eca51149b0790b52eec3328eae"
+    },
+    {
+      "key": "nhl_prior",
+      "url": "https://api-web.nhle.com/v1/schedule/2026-12-05",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 96220,
+      "sha256": "ea6495a86eb611fb789259c56da633243be52dc601bbf6f40878c55155b769ab"
+    },
+    {
+      "key": "mp_goalies",
+      "url": "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/goalies.csv",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 74160,
+      "sha256": "7d0df98e21516239ba2eba9041f694357dbe71fd90d54bd2e6388c5cfc202d9e"
+    },
+    {
+      "key": "stake_rules",
+      "url": "https://stake.com/policies/sportsbook",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 2309998,
+      "sha256": "e48d9f65f13565027b12767d3c815d79145e1514e0b9cc0eb97e2ed84c97f575"
+    },
+    {
+      "key": "dk_rules",
+      "url": "https://boothillcasino.com/wp-content/uploads/2026/10/KS-DKE-House-Rules-v13.0-EN-CLEAN-9.2.26.pdf",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 1229175,
+      "sha256": "a6d3dbbc398611bc6cc5d1b752ac542c2a22003bc5b0fc08d3a1253d2b867ca3"
+    },
+    {
+      "key": "fd_rules",
+      "url": "https://policies.fanduel.com/SB/NJ/2026-08-27T12-13-39.html",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 709920,
+      "sha256": "779403fcc39b4423ae74b181973e17b82be62b50ba93230fbd4aa0d235c8229d"
+    },
+    {
+      "key": "fd_4",
+      "url": "https://www.fanduel.com/research/oilers-vs-blackhawks-prediction-nhl-odds-12-6-2026",
+      "fetchedAt": "2026-12-06T03:34:30Z",
+      "status": 200,
+      "bytes": 329077,
+      "sha256": "26877db6764566f323657b69b9ca4eed8dce2bfd5fe8f96d67703cfcad9d6760"
+    },
+    {
+      "key": "landing_1",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020476/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 22474
+    },
+    {
+      "key": "landing_2",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020477/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 21446
+    },
+    {
+      "key": "landing_3",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020478/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 21295
+    },
+    {
+      "key": "landing_4",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020479/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 22521
+    },
+    {
+      "key": "landing_5",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020480/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 22535
+    },
+    {
+      "key": "landing_6",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020481/landing",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 22946
+    },
+    {
+      "key": "ott_previous",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020469/boxscore",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 13308
+    },
+    {
+      "key": "wpg_previous",
+      "url": "https://api-web.nhle.com/v1/gamecenter/2026020472/boxscore",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 13281
+    },
+    {
+      "key": "goalies",
+      "url": "https://www.dailyfaceoff.com/starting-goalies/2026-12-06",
+      "fetchedAt": "2026-12-06T03:36:23Z",
+      "status": 200,
+      "bytes": 160244
+    },
+    {
+      "key": "nhl_schedule",
+      "url": "https://api-web.nhle.com/v1/schedule/2026-12-06",
+      "fetchedAt": "2026-12-06T03:39:50Z",
+      "status": 200,
+      "bytes": 97798,
+      "sha256": "82b294a6af4269a1c738252d625094df395202290bb57f479a2a8c965c69261e"
+    },
+    {
+      "key": "mp_teams",
+      "url": "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv",
+      "fetchedAt": "2026-12-06T03:39:50Z",
+      "status": 200,
+      "bytes": 93443,
+      "sha256": "a34201dd162da98d09b26f960d2a424c2ff9b890b6af799fc43df98da34dccc0"
+    },
+    {
+      "key": "stake_1",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "fetchedAt": "2026-12-06T03:39:50Z",
+      "status": 200,
+      "bytes": 930583,
+      "sha256": "f5257112132b61de4d4b33a067db49902b6c1824bc31a9ccd4a212f4687e73d3"
+    }
+  ],
+  "events": [
+    {
+      "number": 1,
+      "espnId": "401892871",
+      "nhlId": 2026020476,
+      "start": "2026-12-06T20:00Z",
+      "name": "San Jose Sharks at Pittsburgh Penguins",
+      "away": "SJS",
+      "home": "PIT",
+      "participants": [
+        {
+          "id": "nhl:espn:18",
+          "name": "San Jose Sharks"
+        },
+        {
+          "id": "nhl:espn:16",
+          "name": "Pittsburgh Penguins"
+        }
+      ],
+      "stats": {
+        "SJS": {
+          "avgGoalsAgainst": "3.84",
+          "avgShotsAgainst": "30.5",
+          "penaltyKillPct": "70.8",
+          "powerPlayGoalsAgainst": "33",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.59",
+          "avgShots": "27.4",
+          "powerPlayGoals": "24",
+          "powerPlayPct": "20.9",
+          "shortHandedGoals": "4",
+          "penaltyMinutes": "340"
+        },
+        "PIT": {
+          "avgGoalsAgainst": "3.50",
+          "avgShotsAgainst": "27.4",
+          "penaltyKillPct": "77.8",
+          "powerPlayGoalsAgainst": "16",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.96",
+          "avgShots": "28.1",
+          "powerPlayGoals": "14",
+          "powerPlayPct": "18.7",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "174"
+        }
+      },
+      "xgf5v5": {
+        "PIT": 0.5266133591793878,
+        "SJS": 0.4619246215631757
+      },
+      "injuries": [
+        {
+          "team": "PIT",
+          "name": "Elmer Soderblom",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "PIT",
+          "name": "Egor Chinakhov",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "PIT",
+          "name": "Nick Robertson",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "PIT",
+          "name": "Ryan Graves",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SJ",
+          "name": "Igor Chernyshov",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SJ",
+          "name": "Quentin Musty",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SJ",
+          "name": "Kyle Keyser",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "PIT": [
+          {
+            "id": "401892808",
+            "gameDate": "2026-11-28T01:00Z",
+            "score": "6-3"
+          },
+          {
+            "id": "401892815",
+            "gameDate": "2026-11-29T00:00Z",
+            "score": "3-2 OT"
+          },
+          {
+            "id": "401892827",
+            "gameDate": "2026-12-01T00:00Z",
+            "score": "5-3"
+          },
+          {
+            "id": "401892841",
+            "gameDate": "2026-12-03T01:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892862",
+            "gameDate": "2026-12-05T20:00Z",
+            "score": "7-4"
+          }
+        ],
+        "SJ": [
+          {
+            "id": "401892805",
+            "gameDate": "2026-11-27T21:00Z",
+            "score": "4-1"
+          },
+          {
+            "id": "401892820",
+            "gameDate": "2026-11-29T02:00Z",
+            "score": "6-3"
+          },
+          {
+            "id": "401892832",
+            "gameDate": "2026-12-02T00:30Z",
+            "score": "5-2"
+          },
+          {
+            "id": "401892846",
+            "gameDate": "2026-12-04T00:00Z",
+            "score": "10-3"
+          },
+          {
+            "id": "401892855",
+            "gameDate": "2026-12-05T00:00Z",
+            "score": "3-2"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Yaroslav Askarov",
+        "Alex Nedeljkovic"
+      ],
+      "home_goalies": [
+        "Arturs Silovs",
+        "Sergei Murashov"
+      ],
+      "archived_home_rate": 3.59,
+      "archived_away_rate": 3.04,
+      "archived_away_goalie": "Yaroslav Askarov",
+      "archived_home_goalie": "Arturs Silovs",
+      "archived_back_to_back": [
+        "PIT"
+      ],
+      "back_to_back": [
+        "PIT"
+      ],
+      "material_input_change": false,
+      "inherited": {
+        "home_ml": [
+          0.58,
+          0.5,
+          0.63
+        ],
+        "home_minus1.5": [
+          0.35,
+          0.29,
+          0.4
+        ],
+        "over5.5": [
+          0.6,
+          0.52,
+          0.66
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892871",
+        "moneyline": {
+          "away": "+114",
+          "home": "-135"
+        },
+        "puckline": {
+          "away": {
+            "line": "+1.5",
+            "odds": "-205"
+          },
+          "home": {
+            "line": "-1.5",
+            "odds": "+170"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o6.5",
+            "odds": "-122"
+          },
+          "under": {
+            "line": "u6.5",
+            "odds": "+102"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-06T20:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    },
+    {
+      "number": 2,
+      "espnId": "401892872",
+      "nhlId": 2026020477,
+      "start": "2026-12-06T22:00Z",
+      "name": "Nashville Predators at St. Louis Blues",
+      "away": "NSH",
+      "home": "STL",
+      "participants": [
+        {
+          "id": "nhl:espn:27",
+          "name": "Nashville Predators"
+        },
+        {
+          "id": "nhl:espn:19",
+          "name": "St. Louis Blues"
+        }
+      ],
+      "stats": {
+        "NSH": {
+          "avgGoalsAgainst": "2.75",
+          "avgShotsAgainst": "29.1",
+          "penaltyKillPct": "90.1",
+          "powerPlayGoalsAgainst": "7",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.14",
+          "avgShots": "26.8",
+          "powerPlayGoals": "19",
+          "powerPlayPct": "21.8",
+          "shortHandedGoals": "3",
+          "penaltyMinutes": "177"
+        },
+        "STL": {
+          "avgGoalsAgainst": "3.07",
+          "avgShotsAgainst": "29.4",
+          "penaltyKillPct": "81.6",
+          "powerPlayGoalsAgainst": "14",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.21",
+          "avgShots": "26.4",
+          "powerPlayGoals": "17",
+          "powerPlayPct": "22.7",
+          "shortHandedGoals": "3",
+          "penaltyMinutes": "224"
+        }
+      },
+      "xgf5v5": {
+        "STL": 0.4957359444093493,
+        "NSH": 0.4810943242139649
+      },
+      "injuries": [
+        {
+          "team": "STL",
+          "name": "Pavel Buchnevich",
+          "status": "Day-To-Day"
+        },
+        {
+          "team": "STL",
+          "name": "Torey Krug",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "STL",
+          "name": "Dillon Dube",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "STL",
+          "name": "Tyler Tucker",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "STL": [
+          {
+            "id": "401892785",
+            "gameDate": "2026-11-26T00:00Z",
+            "score": "3-2 SO"
+          },
+          {
+            "id": "401892798",
+            "gameDate": "2026-11-27T19:00Z",
+            "score": "5-3"
+          },
+          {
+            "id": "401892817",
+            "gameDate": "2026-11-29T00:00Z",
+            "score": "4-1"
+          },
+          {
+            "id": "401892841",
+            "gameDate": "2026-12-03T01:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892856",
+            "gameDate": "2026-12-05T01:00Z",
+            "score": "3-0"
+          }
+        ],
+        "NSH": [
+          {
+            "id": "401892797",
+            "gameDate": "2026-11-27T18:00Z",
+            "score": "6-5 SO"
+          },
+          {
+            "id": "401892812",
+            "gameDate": "2026-11-29T00:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892825",
+            "gameDate": "2026-11-30T18:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892849",
+            "gameDate": "2026-12-04T01:00Z",
+            "score": "6-0"
+          },
+          {
+            "id": "401892861",
+            "gameDate": "2026-12-05T19:00Z",
+            "score": "2-1"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Juuse Saros",
+        "Justus Annunen"
+      ],
+      "home_goalies": [
+        "Joel Hofer",
+        "Jordan Binnington"
+      ],
+      "archived_home_rate": 3.11,
+      "archived_away_rate": 2.52,
+      "archived_away_goalie": "Juuse Saros",
+      "archived_home_goalie": "Joel Hofer",
+      "archived_back_to_back": [
+        "NSH"
+      ],
+      "back_to_back": [
+        "NSH"
+      ],
+      "material_input_change": false,
+      "inherited": {
+        "home_ml": [
+          0.59,
+          0.5,
+          0.64
+        ],
+        "over6.5": [
+          0.4,
+          0.38,
+          0.5
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892872",
+        "moneyline": {
+          "away": "+130",
+          "home": "-155"
+        },
+        "puckline": {
+          "away": {
+            "line": "+1.5",
+            "odds": "-192"
+          },
+          "home": {
+            "line": "-1.5",
+            "odds": "+160"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o5.5",
+            "odds": "-135"
+          },
+          "under": {
+            "line": "u5.5",
+            "odds": "+114"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-06T22:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    },
+    {
+      "number": 3,
+      "espnId": "401892873",
+      "nhlId": 2026020478,
+      "start": "2026-12-07T00:00Z",
+      "name": "Ottawa Senators at Montreal Canadiens",
+      "away": "OTT",
+      "home": "MTL",
+      "participants": [
+        {
+          "id": "nhl:espn:14",
+          "name": "Ottawa Senators"
+        },
+        {
+          "id": "nhl:espn:10",
+          "name": "Montreal Canadiens"
+        }
+      ],
+      "stats": {
+        "OTT": {
+          "avgGoalsAgainst": "2.93",
+          "avgShotsAgainst": "26.4",
+          "penaltyKillPct": "78.0",
+          "powerPlayGoalsAgainst": "22",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.13",
+          "avgShots": "26.4",
+          "powerPlayGoals": "12",
+          "powerPlayPct": "11.4",
+          "shortHandedGoals": "3",
+          "penaltyMinutes": "332"
+        },
+        "MTL": {
+          "avgGoalsAgainst": "3.03",
+          "avgShotsAgainst": "27.1",
+          "penaltyKillPct": "77.7",
+          "powerPlayGoalsAgainst": "23",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.72",
+          "avgShots": "27.3",
+          "powerPlayGoals": "10",
+          "powerPlayPct": "12.3",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "329"
+        }
+      },
+      "xgf5v5": {
+        "MTL": 0.5192120622568093,
+        "OTT": 0.5517056137523503
+      },
+      "injuries": [
+        {
+          "team": "MTL",
+          "name": "Zack Bolduc",
+          "status": "Out"
+        },
+        {
+          "team": "MTL",
+          "name": "Kaiden Guhle",
+          "status": "Out"
+        },
+        {
+          "team": "MTL",
+          "name": "Mike Matheson",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "MTL",
+          "name": "Chris Kreider",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "OTT",
+          "name": "Warren Foegele",
+          "status": "Out"
+        },
+        {
+          "team": "OTT",
+          "name": "William Eklund",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "MTL": [
+          {
+            "id": "401892792",
+            "gameDate": "2026-11-26T02:30Z",
+            "score": "6-0"
+          },
+          {
+            "id": "401892810",
+            "gameDate": "2026-11-28T21:00Z",
+            "score": "6-2"
+          },
+          {
+            "id": "401892830",
+            "gameDate": "2026-12-01T02:30Z",
+            "score": "1-0 OT"
+          },
+          {
+            "id": "401892840",
+            "gameDate": "2026-12-03T00:30Z",
+            "score": "2-1"
+          },
+          {
+            "id": "401892860",
+            "gameDate": "2026-12-05T18:00Z",
+            "score": "4-2"
+          }
+        ],
+        "OTT": [
+          {
+            "id": "401892799",
+            "gameDate": "2026-11-27T20:00Z",
+            "score": "6-2"
+          },
+          {
+            "id": "401892816",
+            "gameDate": "2026-11-29T00:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892825",
+            "gameDate": "2026-11-30T18:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892844",
+            "gameDate": "2026-12-04T00:00Z",
+            "score": "5-1"
+          },
+          {
+            "id": "401892864",
+            "gameDate": "2026-12-06T00:00Z",
+            "score": "4-0"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Linus Ullmark",
+        "Samuel Ersson"
+      ],
+      "home_goalies": [
+        "Jacob Fowler",
+        "Jakub Dobes"
+      ],
+      "archived_home_rate": 2.47,
+      "archived_away_rate": 2.76,
+      "archived_away_goalie": "Linus Ullmark",
+      "archived_home_goalie": "Jacob Fowler",
+      "archived_back_to_back": [
+        "MTL"
+      ],
+      "back_to_back": [
+        "OTT",
+        "MTL"
+      ],
+      "material_input_change": true,
+      "inherited": {
+        "home_ml": [
+          0.42,
+          0.38,
+          0.5
+        ],
+        "over6.5": [
+          0.36,
+          0.32,
+          0.43
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892873",
+        "moneyline": {
+          "away": "+105",
+          "home": "-125"
+        },
+        "puckline": {
+          "away": {
+            "line": "+1.5",
+            "odds": "-245"
+          },
+          "home": {
+            "line": "-1.5",
+            "odds": "+200"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o6.5",
+            "odds": "+110"
+          },
+          "under": {
+            "line": "u6.5",
+            "odds": "-130"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-07T00:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    },
+    {
+      "number": 4,
+      "espnId": "401892874",
+      "nhlId": 2026020479,
+      "start": "2026-12-07T00:00Z",
+      "name": "Edmonton Oilers at Chicago Blackhawks",
+      "away": "EDM",
+      "home": "CHI",
+      "participants": [
+        {
+          "id": "nhl:espn:6",
+          "name": "Edmonton Oilers"
+        },
+        {
+          "id": "nhl:espn:4",
+          "name": "Chicago Blackhawks"
+        }
+      ],
+      "stats": {
+        "EDM": {
+          "avgGoalsAgainst": "2.87",
+          "avgShotsAgainst": "27.2",
+          "penaltyKillPct": "79.0",
+          "powerPlayGoalsAgainst": "21",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.68",
+          "avgShots": "24.9",
+          "powerPlayGoals": "31",
+          "powerPlayPct": "29.8",
+          "shortHandedGoals": "5",
+          "penaltyMinutes": "315"
+        },
+        "CHI": {
+          "avgGoalsAgainst": "3.67",
+          "avgShotsAgainst": "30.4",
+          "penaltyKillPct": "80.4",
+          "powerPlayGoalsAgainst": "19",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "2.50",
+          "avgShots": "22.3",
+          "powerPlayGoals": "20",
+          "powerPlayPct": "24.4",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "264"
+        }
+      },
+      "xgf5v5": {
+        "CHI": 0.4194970607446114,
+        "EDM": 0.4744336569579288
+      },
+      "injuries": [
+        {
+          "team": "CHI",
+          "name": "Kevin Korchinski",
+          "status": "Out"
+        },
+        {
+          "team": "CHI",
+          "name": "Patrick Kane",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "CHI",
+          "name": "Connor Bedard",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "CHI",
+          "name": "Bowen Byram",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "EDM",
+          "name": "Zach Hyman",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "EDM",
+          "name": "Filip Hallander",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "EDM",
+          "name": "Alec Regula",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "EDM",
+          "name": "Frederik Andersen",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "EDM",
+          "name": "Mattias Janmark",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "CHI": [
+          {
+            "id": "401892806",
+            "gameDate": "2026-11-27T22:30Z",
+            "score": "2-1"
+          },
+          {
+            "id": "401892823",
+            "gameDate": "2026-11-29T19:00Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892829",
+            "gameDate": "2026-12-01T00:30Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892849",
+            "gameDate": "2026-12-04T01:00Z",
+            "score": "6-0"
+          },
+          {
+            "id": "401892856",
+            "gameDate": "2026-12-05T01:00Z",
+            "score": "3-0"
+          }
+        ],
+        "EDM": [
+          {
+            "id": "401892780",
+            "gameDate": "2026-11-25T01:00Z",
+            "score": "5-3"
+          },
+          {
+            "id": "401892809",
+            "gameDate": "2026-11-28T01:00Z",
+            "score": "4-2"
+          },
+          {
+            "id": "401892822",
+            "gameDate": "2026-11-29T03:00Z",
+            "score": "3-2 OT"
+          },
+          {
+            "id": "401892836",
+            "gameDate": "2026-12-02T01:00Z",
+            "score": "3-2 SO"
+          },
+          {
+            "id": "401892851",
+            "gameDate": "2026-12-04T01:00Z",
+            "score": "4-2"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Devon Levi",
+        "Tristan Jarry"
+      ],
+      "home_goalies": [
+        "Spencer Knight",
+        "Drew Commesso",
+        "Spencer Martin"
+      ],
+      "archived_home_rate": 2.37,
+      "archived_away_rate": 3.59,
+      "archived_away_goalie": "Devon Levi",
+      "archived_home_goalie": "Spencer Knight",
+      "archived_back_to_back": [],
+      "back_to_back": [],
+      "material_input_change": false,
+      "inherited": {
+        "home_ml": [
+          0.32,
+          0.28,
+          0.38
+        ],
+        "away_minus1.5": [
+          0.42,
+          0.36,
+          0.46
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892874",
+        "moneyline": {
+          "away": "-205",
+          "home": "+170"
+        },
+        "puckline": {
+          "away": {
+            "line": "-1.5",
+            "odds": "+124"
+          },
+          "home": {
+            "line": "+1.5",
+            "odds": "-148"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o6.5",
+            "odds": "+110"
+          },
+          "under": {
+            "line": "u6.5",
+            "odds": "-130"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-07T00:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    },
+    {
+      "number": 5,
+      "espnId": "401892875",
+      "nhlId": 2026020480,
+      "start": "2026-12-07T01:00Z",
+      "name": "Winnipeg Jets at Anaheim Ducks",
+      "away": "WPG",
+      "home": "ANA",
+      "participants": [
+        {
+          "id": "nhl:espn:28",
+          "name": "Winnipeg Jets"
+        },
+        {
+          "id": "nhl:espn:25",
+          "name": "Anaheim Ducks"
+        }
+      ],
+      "stats": {
+        "WPG": {
+          "avgGoalsAgainst": "3.20",
+          "avgShotsAgainst": "28.2",
+          "penaltyKillPct": "75.0",
+          "powerPlayGoalsAgainst": "21",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.10",
+          "avgShots": "27.2",
+          "powerPlayGoals": "19",
+          "powerPlayPct": "22.6",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "232"
+        },
+        "ANA": {
+          "avgGoalsAgainst": "3.80",
+          "avgShotsAgainst": "25.6",
+          "penaltyKillPct": "77.2",
+          "powerPlayGoalsAgainst": "23",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.80",
+          "avgShots": "26.7",
+          "powerPlayGoals": "33",
+          "powerPlayPct": "34.7",
+          "shortHandedGoals": "2",
+          "penaltyMinutes": "318"
+        }
+      },
+      "xgf5v5": {
+        "ANA": 0.46134467013068803,
+        "WPG": 0.4912069380872079
+      },
+      "injuries": [
+        {
+          "team": "ANA",
+          "name": "A.J. Greer",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "WPG",
+          "name": "Dylan DeMelo",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "WPG",
+          "name": "Vladislav Namestnikov",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "WPG",
+          "name": "Nick Bjugstad",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "ANA": [
+          {
+            "id": "401892793",
+            "gameDate": "2026-11-26T03:00Z",
+            "score": "7-0"
+          },
+          {
+            "id": "401892804",
+            "gameDate": "2026-11-27T21:00Z",
+            "score": "5-3"
+          },
+          {
+            "id": "401892821",
+            "gameDate": "2026-11-29T02:00Z",
+            "score": "5-4"
+          },
+          {
+            "id": "401892838",
+            "gameDate": "2026-12-02T03:00Z",
+            "score": "5-4 OT"
+          },
+          {
+            "id": "401892858",
+            "gameDate": "2026-12-05T03:00Z",
+            "score": "7-4"
+          }
+        ],
+        "WPG": [
+          {
+            "id": "401892807",
+            "gameDate": "2026-11-28T00:30Z",
+            "score": "3-1"
+          },
+          {
+            "id": "401892813",
+            "gameDate": "2026-11-29T00:00Z",
+            "score": "2-1"
+          },
+          {
+            "id": "401892829",
+            "gameDate": "2026-12-01T00:30Z",
+            "score": "3-2"
+          },
+          {
+            "id": "401892842",
+            "gameDate": "2026-12-03T02:30Z",
+            "score": "6-5 SO"
+          },
+          {
+            "id": "401892867",
+            "gameDate": "2026-12-06T00:00Z",
+            "score": "3-2"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Stuart Skinner",
+        "Nico Daws"
+      ],
+      "home_goalies": [
+        "Lukas Dostal",
+        "Ville Husso",
+        "Laurent Brossoit"
+      ],
+      "archived_home_rate": 3.74,
+      "archived_away_rate": 3.46,
+      "archived_away_goalie": "Stuart Skinner",
+      "archived_home_goalie": "Lukas Dostal",
+      "archived_back_to_back": [],
+      "back_to_back": [
+        "WPG"
+      ],
+      "material_input_change": true,
+      "inherited": {
+        "home_ml": [
+          0.54,
+          0.45,
+          0.58
+        ],
+        "over6.5": [
+          0.58,
+          0.5,
+          0.63
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892875",
+        "moneyline": {
+          "away": "+120",
+          "home": "-142"
+        },
+        "puckline": {
+          "away": {
+            "line": "+1.5",
+            "odds": "-205"
+          },
+          "home": {
+            "line": "-1.5",
+            "odds": "+170"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o6.5",
+            "odds": "-135"
+          },
+          "under": {
+            "line": "u6.5",
+            "odds": "+114"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-07T01:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    },
+    {
+      "number": 6,
+      "espnId": "401892876",
+      "nhlId": 2026020481,
+      "start": "2026-12-07T01:00Z",
+      "name": "Buffalo Sabres at Seattle Kraken",
+      "away": "BUF",
+      "home": "SEA",
+      "participants": [
+        {
+          "id": "nhl:espn:2",
+          "name": "Buffalo Sabres"
+        },
+        {
+          "id": "nhl:espn:124292",
+          "name": "Seattle Kraken"
+        }
+      ],
+      "stats": {
+        "BUF": {
+          "avgGoalsAgainst": "3.28",
+          "avgShotsAgainst": "27.9",
+          "penaltyKillPct": "72.8",
+          "powerPlayGoalsAgainst": "25",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.21",
+          "avgShots": "26.6",
+          "powerPlayGoals": "15",
+          "powerPlayPct": "16.9",
+          "shortHandedGoals": "1",
+          "penaltyMinutes": "245"
+        },
+        "SEA": {
+          "avgGoalsAgainst": "3.52",
+          "avgShotsAgainst": "29.3",
+          "penaltyKillPct": "67.5",
+          "powerPlayGoalsAgainst": "26",
+          "shortHandedGoalsAgainst": "0",
+          "avgGoals": "3.15",
+          "avgShots": "24.5",
+          "powerPlayGoals": "15",
+          "powerPlayPct": "18.1",
+          "shortHandedGoals": "0",
+          "penaltyMinutes": "252"
+        }
+      },
+      "xgf5v5": {
+        "SEA": 0.4484832166576916,
+        "BUF": 0.48412892696858423
+      },
+      "injuries": [
+        {
+          "team": "SEA",
+          "name": "Berkly Catton",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SEA",
+          "name": "Bobby McMann",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SEA",
+          "name": "Philipp Grubauer",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "SEA",
+          "name": "Jared McCann",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "BUF",
+          "name": "Mattias Samuelsson",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "BUF",
+          "name": "Noah Ostlund",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "BUF",
+          "name": "Tyson Kozak",
+          "status": "Injured Reserve"
+        },
+        {
+          "team": "BUF",
+          "name": "Matt Grzelcyk",
+          "status": "Injured Reserve"
+        }
+      ],
+      "recent": {
+        "SEA": [
+          {
+            "id": "401892809",
+            "gameDate": "2026-11-28T01:00Z",
+            "score": "4-2"
+          },
+          {
+            "id": "401892822",
+            "gameDate": "2026-11-29T03:00Z",
+            "score": "3-2 OT"
+          },
+          {
+            "id": "401892837",
+            "gameDate": "2026-12-02T02:40Z",
+            "score": "4-2"
+          },
+          {
+            "id": "401892852",
+            "gameDate": "2026-12-04T03:00Z",
+            "score": "4-3"
+          },
+          {
+            "id": "401892858",
+            "gameDate": "2026-12-05T03:00Z",
+            "score": "7-4"
+          }
+        ],
+        "BUF": [
+          {
+            "id": "401892782",
+            "gameDate": "2026-11-26T00:00Z",
+            "score": "5-1"
+          },
+          {
+            "id": "401892808",
+            "gameDate": "2026-11-28T01:00Z",
+            "score": "6-3"
+          },
+          {
+            "id": "401892836",
+            "gameDate": "2026-12-02T01:00Z",
+            "score": "3-2 SO"
+          },
+          {
+            "id": "401892850",
+            "gameDate": "2026-12-04T01:00Z",
+            "score": "4-0"
+          },
+          {
+            "id": "401892857",
+            "gameDate": "2026-12-05T02:00Z",
+            "score": "6-4"
+          }
+        ]
+      },
+      "away_goalies": [
+        "Ukko-Pekka Luukkonen",
+        "Colten Ellis",
+        "Alex Lyon"
+      ],
+      "home_goalies": [
+        "Joey Daccord",
+        "Nikke Kokko"
+      ],
+      "archived_home_rate": 3.36,
+      "archived_away_rate": 3.21,
+      "archived_away_goalie": "Ukko-Pekka Luukkonen",
+      "archived_home_goalie": "Joey Daccord",
+      "archived_back_to_back": [],
+      "back_to_back": [],
+      "material_input_change": true,
+      "inherited": {
+        "home_ml": [
+          0.53,
+          0.45,
+          0.57
+        ],
+        "over5.5": [
+          0.62,
+          0.54,
+          0.66
+        ]
+      },
+      "quote": {
+        "book": "DraftKings",
+        "observedAt": "2026-12-06T03:34:29Z",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892876",
+        "moneyline": {
+          "away": "-155",
+          "home": "+130"
+        },
+        "puckline": {
+          "away": {
+            "line": "-1.5",
+            "odds": "+154"
+          },
+          "home": {
+            "line": "+1.5",
+            "odds": "-185"
+          }
+        },
+        "total": {
+          "over": {
+            "line": "o6.5",
+            "odds": "-110"
+          },
+          "under": {
+            "line": "u6.5",
+            "odds": "-110"
+          }
+        },
+        "bookmakerUpdatedAt": null
+      },
+      "officialGameState": "FUT",
+      "officialStart": "2026-12-07T01:00:00Z",
+      "officialOT": true,
+      "officialShootout": true
+    }
+  ],
+  "goalies": [
+    {
+      "name": "Igor Shesterkin",
+      "team": "NYR",
+      "games": 5,
+      "gsax": 4.960000000000001,
+      "minutes": 267.68333333333334
+    },
+    {
+      "name": "Daniil Tarasov",
+      "team": "DET",
+      "games": 13,
+      "gsax": 10.600000000000001,
+      "minutes": 723.3833333333333
+    },
+    {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "games": 21,
+      "gsax": 10.04,
+      "minutes": 1252.8166666666666
+    },
+    {
+      "name": "Karel Vejmelka",
+      "team": "UTA",
+      "games": 20,
+      "gsax": -8.219999999999999,
+      "minutes": 1168.8333333333333
+    },
+    {
+      "name": "Jake Oettinger",
+      "team": "DAL",
+      "games": 22,
+      "gsax": 14.299999999999997,
+      "minutes": 1281.8666666666666
+    },
+    {
+      "name": "Joseph Woll",
+      "team": "PHI",
+      "games": 16,
+      "gsax": -1.4500000000000028,
+      "minutes": 953.0833333333334
+    },
+    {
+      "name": "Calvin Pickard",
+      "team": "MIN",
+      "games": 3,
+      "gsax": -2.24,
+      "minutes": 183.26666666666668
+    },
+    {
+      "name": "Alex Nedeljkovic",
+      "team": "SJS",
+      "games": 12,
+      "gsax": -4.0,
+      "minutes": 702.7
+    },
+    {
+      "name": "Linus Ullmark",
+      "team": "OTT",
+      "games": 17,
+      "gsax": 9.770000000000003,
+      "minutes": 988.6
+    },
+    {
+      "name": "Adin Hill",
+      "team": "VGK",
+      "games": 15,
+      "gsax": 3.270000000000003,
+      "minutes": 856.2333333333333
+    },
+    {
+      "name": "Ilya Sorokin",
+      "team": "NYI",
+      "games": 20,
+      "gsax": 11.96,
+      "minutes": 1185.65
+    },
+    {
+      "name": "Scott Wedgewood",
+      "team": "COL",
+      "games": 9,
+      "gsax": -2.5599999999999987,
+      "minutes": 510.18333333333334
+    },
+    {
+      "name": "Sergei Bobrovsky",
+      "team": "TOR",
+      "games": 16,
+      "gsax": -3.1000000000000014,
+      "minutes": 960.55
+    },
+    {
+      "name": "Nico Daws",
+      "team": "WPG",
+      "games": 11,
+      "gsax": -0.07000000000000028,
+      "minutes": 598.25
+    },
+    {
+      "name": "Jakub Dobes",
+      "team": "MTL",
+      "games": 11,
+      "gsax": -7.030000000000001,
+      "minutes": 651.6
+    },
+    {
+      "name": "Arturs Silovs",
+      "team": "PIT",
+      "games": 17,
+      "gsax": -3.75,
+      "minutes": 1011.7
+    },
+    {
+      "name": "Jeremy Swayman",
+      "team": "BOS",
+      "games": 21,
+      "gsax": 5.979999999999997,
+      "minutes": 1229.5333333333333
+    },
+    {
+      "name": "Ukko-Pekka Luukkonen",
+      "team": "BUF",
+      "games": 17,
+      "gsax": 2.1599999999999966,
+      "minutes": 946.5333333333333
+    },
+    {
+      "name": "Jordan Binnington",
+      "team": "STL",
+      "games": 8,
+      "gsax": -10.18,
+      "minutes": 474.95
+    },
+    {
+      "name": "Devon Levi",
+      "team": "EDM",
+      "games": 17,
+      "gsax": 1.1400000000000006,
+      "minutes": 1024.45
+    },
+    {
+      "name": "Connor Hellebuyck",
+      "team": "NJD",
+      "games": 14,
+      "gsax": 4.170000000000002,
+      "minutes": 797.9833333333333
+    },
+    {
+      "name": "Joey Daccord",
+      "team": "SEA",
+      "games": 17,
+      "gsax": -3.3100000000000023,
+      "minutes": 793.3
+    },
+    {
+      "name": "Colten Ellis",
+      "team": "BUF",
+      "games": 10,
+      "gsax": 0.6499999999999986,
+      "minutes": 531.5666666666667
+    },
+    {
+      "name": "Stuart Skinner",
+      "team": "WPG",
+      "games": 21,
+      "gsax": 0.38000000000000256,
+      "minutes": 1182.0666666666666
+    },
+    {
+      "name": "Jacob Fowler",
+      "team": "MTL",
+      "games": 19,
+      "gsax": 13.0,
+      "minutes": 1149.4666666666667
+    },
+    {
+      "name": "Matt Murray",
+      "team": "NSH",
+      "games": 1,
+      "gsax": 0.8300000000000001,
+      "minutes": 64.95
+    },
+    {
+      "name": "Clay Stevenson",
+      "team": "WSH",
+      "games": 6,
+      "gsax": -1.5099999999999998,
+      "minutes": 325.98333333333335
+    },
+    {
+      "name": "Matt Tomkins",
+      "team": "EDM",
+      "games": 2,
+      "gsax": 0.009999999999999787,
+      "minutes": 116.45
+    },
+    {
+      "name": "Spencer Martin",
+      "team": "NYR",
+      "games": 1,
+      "gsax": -1.09,
+      "minutes": 35.35
+    },
+    {
+      "name": "Andrei Vasilevskiy",
+      "team": "TBL",
+      "games": 20,
+      "gsax": 4.149999999999999,
+      "minutes": 1196.6166666666666
+    },
+    {
+      "name": "Semyon Varlamov",
+      "team": "NYI",
+      "games": 10,
+      "gsax": 6.880000000000003,
+      "minutes": 565.95
+    },
+    {
+      "name": "Anton Forsberg",
+      "team": "LAK",
+      "games": 10,
+      "gsax": -2.370000000000001,
+      "minutes": 568.4
+    },
+    {
+      "name": "Jet Greaves",
+      "team": "CBJ",
+      "games": 13,
+      "gsax": -0.38000000000000256,
+      "minutes": 695.7666666666667
+    },
+    {
+      "name": "Lukas Dostal",
+      "team": "ANA",
+      "games": 16,
+      "gsax": -10.100000000000001,
+      "minutes": 846.35
+    },
+    {
+      "name": "Logan Thompson",
+      "team": "WSH",
+      "games": 19,
+      "gsax": -1.8400000000000034,
+      "minutes": 1043.75
+    },
+    {
+      "name": "Spencer Knight",
+      "team": "CHI",
+      "games": 23,
+      "gsax": -0.060000000000002274,
+      "minutes": 1323.6333333333334
+    },
+    {
+      "name": "John Gibson",
+      "team": "DET",
+      "games": 17,
+      "gsax": -7.490000000000002,
+      "minutes": 921.0833333333334
+    },
+    {
+      "name": "Charlie Lindgren",
+      "team": "WSH",
+      "games": 8,
+      "gsax": -6.32,
+      "minutes": 438.05
+    },
+    {
+      "name": "Nikke Kokko",
+      "team": "SEA",
+      "games": 1,
+      "gsax": -0.31000000000000005,
+      "minutes": 47.983333333333334
+    },
+    {
+      "name": "Jacob Markstrom",
+      "team": "FLA",
+      "games": 17,
+      "gsax": 4.82,
+      "minutes": 979.8
+    },
+    {
+      "name": "Alex Lyon",
+      "team": "BUF",
+      "games": 5,
+      "gsax": -1.5,
+      "minutes": 271.0
+    },
+    {
+      "name": "Akira Schmid",
+      "team": "FLA",
+      "games": 13,
+      "gsax": 2.3699999999999974,
+      "minutes": 758.2833333333333
+    },
+    {
+      "name": "Carter Hart",
+      "team": "VGK",
+      "games": 16,
+      "gsax": -0.35999999999999943,
+      "minutes": 970.1666666666666
+    },
+    {
+      "name": "Yaroslav Askarov",
+      "team": "SJS",
+      "games": 21,
+      "gsax": 0.3400000000000034,
+      "minutes": 1225.7166666666667
+    },
+    {
+      "name": "Drew Commesso",
+      "team": "CHI",
+      "games": 4,
+      "gsax": 4.08,
+      "minutes": 208.41666666666666
+    },
+    {
+      "name": "Devin Cooley",
+      "team": "CGY",
+      "games": 13,
+      "gsax": 6.25,
+      "minutes": 736.9
+    },
+    {
+      "name": "Sebastian Cossa",
+      "team": "UTA",
+      "games": 13,
+      "gsax": -9.969999999999999,
+      "minutes": 700.3
+    },
+    {
+      "name": "Brandon Bussi",
+      "team": "CAR",
+      "games": 11,
+      "gsax": 2.879999999999999,
+      "minutes": 666.6
+    },
+    {
+      "name": "Mackenzie Blackwood",
+      "team": "COL",
+      "games": 20,
+      "gsax": 2.240000000000002,
+      "minutes": 1166.8833333333334
+    },
+    {
+      "name": "Tristan Jarry",
+      "team": "EDM",
+      "games": 12,
+      "gsax": 0.7700000000000031,
+      "minutes": 733.7333333333333
+    },
+    {
+      "name": "Michael DiPietro",
+      "team": "BOS",
+      "games": 8,
+      "gsax": 4.969999999999999,
+      "minutes": 453.3
+    },
+    {
+      "name": "Jake Allen",
+      "team": "NJD",
+      "games": 12,
+      "gsax": -9.129999999999999,
+      "minutes": 712.2166666666667
+    },
+    {
+      "name": "Arsenii Sergeev",
+      "team": "CGY",
+      "games": 1,
+      "gsax": -0.8600000000000003,
+      "minutes": 60.0
+    },
+    {
+      "name": "Laurent Brossoit",
+      "team": "ANA",
+      "games": 8,
+      "gsax": -1.3999999999999986,
+      "minutes": 474.96666666666664
+    },
+    {
+      "name": "Filip Gustavsson",
+      "team": "MIN",
+      "games": 2,
+      "gsax": -1.46,
+      "minutes": 118.25
+    },
+    {
+      "name": "James Reimer",
+      "team": "NYR",
+      "games": 1,
+      "gsax": -1.97,
+      "minutes": 20.0
+    },
+    {
+      "name": "Leevi Merilinen",
+      "team": "VAN",
+      "games": 22,
+      "gsax": -7.3700000000000045,
+      "minutes": 1238.8166666666666
+    },
+    {
+      "name": "Michal Postava",
+      "team": "DET",
+      "games": 2,
+      "gsax": -0.29000000000000004,
+      "minutes": 83.01666666666667
+    },
+    {
+      "name": "Dennis Hildeby",
+      "team": "TBL",
+      "games": 7,
+      "gsax": -4.75,
+      "minutes": 423.3833333333333
+    },
+    {
+      "name": "Jesper Wallstedt",
+      "team": "MIN",
+      "games": 26,
+      "gsax": 14.180000000000007,
+      "minutes": 1573.6333333333334
+    },
+    {
+      "name": "Dan Vladar",
+      "team": "PHI",
+      "games": 15,
+      "gsax": -3.9299999999999997,
+      "minutes": 902.5333333333333
+    },
+    {
+      "name": "Arvid Soderblom",
+      "team": "CHI",
+      "games": 5,
+      "gsax": -6.119999999999999,
+      "minutes": 269.78333333333336
+    },
+    {
+      "name": "Ville Husso",
+      "team": "ANA",
+      "games": 9,
+      "gsax": -3.3299999999999983,
+      "minutes": 457.3666666666667
+    },
+    {
+      "name": "Joonas Korpisalo",
+      "team": "NYR",
+      "games": 6,
+      "gsax": 2.780000000000001,
+      "minutes": 358.8666666666667
+    },
+    {
+      "name": "Dustin Wolf",
+      "team": "CGY",
+      "games": 17,
+      "gsax": -3.8299999999999983,
+      "minutes": 994.8
+    },
+    {
+      "name": "Dylan Garand",
+      "team": "NYR",
+      "games": 18,
+      "gsax": 2.469999999999999,
+      "minutes": 985.7166666666667
+    },
+    {
+      "name": "Cooper Black",
+      "team": "FLA",
+      "games": 1,
+      "gsax": -1.01,
+      "minutes": 57.083333333333336
+    },
+    {
+      "name": "Justus Annunen",
+      "team": "NSH",
+      "games": 8,
+      "gsax": -0.6900000000000013,
+      "minutes": 392.01666666666665
+    },
+    {
+      "name": "Darcy Kuemper",
+      "team": "LAK",
+      "games": 17,
+      "gsax": -5.700000000000003,
+      "minutes": 989.0
+    },
+    {
+      "name": "Kevin Lankinen",
+      "team": "VAN",
+      "games": 11,
+      "gsax": -12.939999999999998,
+      "minutes": 533.4333333333333
+    },
+    {
+      "name": "Nikita Tolopilo",
+      "team": "VAN",
+      "games": 2,
+      "gsax": 0.9199999999999999,
+      "minutes": 72.73333333333333
+    },
+    {
+      "name": "Sergei Murashov",
+      "team": "PIT",
+      "games": 11,
+      "gsax": -3.6000000000000014,
+      "minutes": 656.4833333333333
+    },
+    {
+      "name": "Philipp Grubauer",
+      "team": "SEA",
+      "games": 15,
+      "gsax": 0.20000000000000284,
+      "minutes": 775.9333333333333
+    },
+    {
+      "name": "Pyotr Kochetkov",
+      "team": "CAR",
+      "games": 17,
+      "gsax": 8.899999999999999,
+      "minutes": 1017.9166666666666
+    },
+    {
+      "name": "Samuel Ersson",
+      "team": "OTT",
+      "games": 12,
+      "gsax": -4.899999999999999,
+      "minutes": 600.4666666666667
+    },
+    {
+      "name": "Joel Hofer",
+      "team": "STL",
+      "games": 21,
+      "gsax": 13.799999999999997,
+      "minutes": 1264.6333333333334
+    },
+    {
+      "name": "Casey DeSmith",
+      "team": "DAL",
+      "games": 8,
+      "gsax": -4.300000000000001,
+      "minutes": 412.98333333333335
+    },
+    {
+      "name": "Anthony Stolarz",
+      "team": "TOR",
+      "games": 14,
+      "gsax": 1.6000000000000014,
+      "minutes": 836.1666666666666
+    },
+    {
+      "name": "Jonas Johansson",
+      "team": "OTT",
+      "games": 4,
+      "gsax": -3.9700000000000006,
+      "minutes": 208.58333333333334
+    },
+    {
+      "name": "Cam Talbot",
+      "team": "CBJ",
+      "games": 15,
+      "gsax": 7.630000000000003,
+      "minutes": 864.15
+    }
+  ],
+  "priorOfficialSchedule": {
+    "date": "2026-12-05",
+    "games": [
+      {
+        "id": 2026020464,
+        "startTimeUTC": "2026-12-05T18:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 17,
+          "commonName": {
+            "default": "Red Wings"
+          },
+          "placeName": {
+            "default": "Detroit"
+          },
+          "placeNameWithPreposition": {
+            "default": "Detroit",
+            "fr": "de Detroit"
+          },
+          "abbrev": "DET",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
+          "awaySplitSquad": false,
+          "score": 3
+        },
+        "homeTeam": {
+          "id": 6,
+          "commonName": {
+            "default": "Bruins"
+          },
+          "placeName": {
+            "default": "Boston"
+          },
+          "placeNameWithPreposition": {
+            "default": "Boston",
+            "fr": "de Boston"
+          },
+          "abbrev": "BOS",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
+          "homeSplitSquad": false,
+          "score": 6
+        }
+      },
+      {
+        "id": 2026020465,
+        "startTimeUTC": "2026-12-05T18:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 13,
+          "commonName": {
+            "default": "Panthers"
+          },
+          "placeName": {
+            "default": "Florida",
+            "fr": "Floride"
+          },
+          "placeNameWithPreposition": {
+            "default": "Florida",
+            "fr": "de la Floride"
+          },
+          "abbrev": "FLA",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
+          "awaySplitSquad": false,
+          "score": 2
+        },
+        "homeTeam": {
+          "id": 8,
+          "commonName": {
+            "default": "Canadiens"
+          },
+          "placeName": {
+            "default": "Montr\u00e9al"
+          },
+          "placeNameWithPreposition": {
+            "default": "Montr\u00e9al",
+            "fr": "de Montr\u00e9al"
+          },
+          "abbrev": "MTL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg",
+          "homeSplitSquad": false,
+          "score": 4
+        }
+      },
+      {
+        "id": 2026020466,
+        "startTimeUTC": "2026-12-05T19:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 29,
+          "commonName": {
+            "default": "Blue Jackets"
+          },
+          "placeName": {
+            "default": "Columbus"
+          },
+          "placeNameWithPreposition": {
+            "default": "Columbus",
+            "fr": "de Columbus"
+          },
+          "abbrev": "CBJ",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
+          "awaySplitSquad": false,
+          "score": 2
+        },
+        "homeTeam": {
+          "id": 18,
+          "commonName": {
+            "default": "Predators"
+          },
+          "placeName": {
+            "default": "Nashville"
+          },
+          "placeNameWithPreposition": {
+            "default": "Nashville",
+            "fr": "de Nashville"
+          },
+          "abbrev": "NSH",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
+          "homeSplitSquad": false,
+          "score": 1
+        }
+      },
+      {
+        "id": 2026020467,
+        "startTimeUTC": "2026-12-05T20:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 1,
+          "commonName": {
+            "default": "Devils"
+          },
+          "placeName": {
+            "default": "New Jersey"
+          },
+          "placeNameWithPreposition": {
+            "default": "New Jersey",
+            "fr": "du New Jersey"
+          },
+          "abbrev": "NJD",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
+          "awaySplitSquad": false,
+          "score": 7
+        },
+        "homeTeam": {
+          "id": 5,
+          "commonName": {
+            "default": "Penguins"
+          },
+          "placeName": {
+            "default": "Pittsburgh"
+          },
+          "placeNameWithPreposition": {
+            "default": "Pittsburgh",
+            "fr": "de Pittsburgh"
+          },
+          "abbrev": "PIT",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg",
+          "homeSplitSquad": false,
+          "score": 4
+        }
+      },
+      {
+        "id": 2026020468,
+        "startTimeUTC": "2026-12-05T20:30:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 15,
+          "commonName": {
+            "default": "Capitals"
+          },
+          "placeName": {
+            "default": "Washington"
+          },
+          "placeNameWithPreposition": {
+            "default": "Washington",
+            "fr": "de Washington"
+          },
+          "abbrev": "WSH",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
+          "awaySplitSquad": false,
+          "score": 10
+        },
+        "homeTeam": {
+          "id": 20,
+          "commonName": {
+            "default": "Flames"
+          },
+          "placeName": {
+            "default": "Calgary"
+          },
+          "placeNameWithPreposition": {
+            "default": "Calgary",
+            "fr": "de Calgary"
+          },
+          "abbrev": "CGY",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CGY_dark.svg",
+          "homeSplitSquad": false,
+          "score": 3
+        }
+      },
+      {
+        "id": 2026020469,
+        "startTimeUTC": "2026-12-06T00:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 14,
+          "commonName": {
+            "default": "Lightning"
+          },
+          "placeName": {
+            "default": "Tampa Bay"
+          },
+          "placeNameWithPreposition": {
+            "default": "Tampa Bay",
+            "fr": "de Tampa Bay"
+          },
+          "abbrev": "TBL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
+          "awaySplitSquad": false,
+          "score": 0
+        },
+        "homeTeam": {
+          "id": 9,
+          "commonName": {
+            "default": "Senators",
+            "fr": "S\u00e9nateurs"
+          },
+          "placeName": {
+            "default": "Ottawa"
+          },
+          "placeNameWithPreposition": {
+            "default": "Ottawa",
+            "fr": "d'Ottawa"
+          },
+          "abbrev": "OTT",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
+          "homeSplitSquad": false,
+          "score": 4
+        }
+      },
+      {
+        "id": 2026020470,
+        "startTimeUTC": "2026-12-06T00:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 21,
+          "commonName": {
+            "default": "Avalanche"
+          },
+          "placeName": {
+            "default": "Colorado"
+          },
+          "placeNameWithPreposition": {
+            "default": "Colorado",
+            "fr": "du Colorado"
+          },
+          "abbrev": "COL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
+          "awaySplitSquad": false,
+          "score": 4
+        },
+        "homeTeam": {
+          "id": 3,
+          "commonName": {
+            "default": "Rangers"
+          },
+          "placeName": {
+            "default": "New York"
+          },
+          "placeNameWithPreposition": {
+            "default": "New York",
+            "fr": "de New York"
+          },
+          "abbrev": "NYR",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
+          "homeSplitSquad": false,
+          "score": 3
+        }
+      },
+      {
+        "id": 2026020471,
+        "startTimeUTC": "2026-12-06T00:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 10,
+          "commonName": {
+            "default": "Maple Leafs"
+          },
+          "placeName": {
+            "default": "Toronto"
+          },
+          "placeNameWithPreposition": {
+            "default": "Toronto",
+            "fr": "de Toronto"
+          },
+          "abbrev": "TOR",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
+          "awaySplitSquad": false,
+          "score": 3
+        },
+        "homeTeam": {
+          "id": 12,
+          "commonName": {
+            "default": "Hurricanes"
+          },
+          "placeName": {
+            "default": "Carolina",
+            "fr": "Caroline"
+          },
+          "placeNameWithPreposition": {
+            "default": "Carolina",
+            "fr": "de la Caroline"
+          },
+          "abbrev": "CAR",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+          "homeSplitSquad": false,
+          "score": 4
+        }
+      },
+      {
+        "id": 2026020472,
+        "startTimeUTC": "2026-12-06T00:00:00Z",
+        "gameState": "OFF",
+        "awayTeam": {
+          "id": 52,
+          "commonName": {
+            "default": "Jets"
+          },
+          "placeName": {
+            "default": "Winnipeg"
+          },
+          "placeNameWithPreposition": {
+            "default": "Winnipeg",
+            "fr": "de Winnipeg"
+          },
+          "abbrev": "WPG",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
+          "awaySplitSquad": false,
+          "score": 2
+        },
+        "homeTeam": {
+          "id": 54,
+          "commonName": {
+            "default": "Golden Knights"
+          },
+          "placeName": {
+            "default": "Vegas"
+          },
+          "placeNameWithPreposition": {
+            "default": "Vegas",
+            "fr": "de Vegas"
+          },
+          "abbrev": "VGK",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg",
+          "homeSplitSquad": false,
+          "score": 3
+        }
+      },
+      {
+        "id": 2026020473,
+        "startTimeUTC": "2026-12-06T01:00:00Z",
+        "gameState": "FINAL",
+        "awayTeam": {
+          "id": 4,
+          "commonName": {
+            "default": "Flyers"
+          },
+          "placeName": {
+            "default": "Philadelphia",
+            "fr": "Philadelphie"
+          },
+          "placeNameWithPreposition": {
+            "default": "Philadelphia",
+            "fr": "de Philadelphie"
+          },
+          "abbrev": "PHI",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
+          "awaySplitSquad": false,
+          "score": 1
+        },
+        "homeTeam": {
+          "id": 30,
+          "commonName": {
+            "default": "Wild"
+          },
+          "placeName": {
+            "default": "Minnesota"
+          },
+          "placeNameWithPreposition": {
+            "default": "Minnesota",
+            "fr": "du Minnesota"
+          },
+          "abbrev": "MIN",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg",
+          "homeSplitSquad": false,
+          "score": 2
+        }
+      },
+      {
+        "id": 2026020474,
+        "startTimeUTC": "2026-12-06T03:00:00Z",
+        "gameState": "LIVE",
+        "awayTeam": {
+          "id": 68,
+          "commonName": {
+            "default": "Mammoth"
+          },
+          "placeName": {
+            "default": "Utah"
+          },
+          "placeNameWithPreposition": {
+            "default": "Utah",
+            "fr": "de l'Utah"
+          },
+          "abbrev": "UTA",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
+          "awaySplitSquad": false,
+          "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/UTA/20262027/UTA-radio.m3u8",
+          "score": 0
+        },
+        "homeTeam": {
+          "id": 26,
+          "commonName": {
+            "default": "Kings"
+          },
+          "placeName": {
+            "default": "Los Angeles"
+          },
+          "placeNameWithPreposition": {
+            "default": "Los Angeles",
+            "fr": "de Los Angeles"
+          },
+          "abbrev": "LAK",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
+          "homeSplitSquad": false,
+          "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/LAK/20262027/LAK-radio.m3u8",
+          "score": 2
+        }
+      },
+      {
+        "id": 2026020475,
+        "startTimeUTC": "2026-12-06T03:00:00Z",
+        "gameState": "LIVE",
+        "awayTeam": {
+          "id": 25,
+          "commonName": {
+            "default": "Stars"
+          },
+          "placeName": {
+            "default": "Dallas"
+          },
+          "placeNameWithPreposition": {
+            "default": "Dallas",
+            "fr": "de Dallas"
+          },
+          "abbrev": "DAL",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
+          "awaySplitSquad": false,
+          "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DAL/20262027/DAL-radio.m3u8",
+          "score": 2
+        },
+        "homeTeam": {
+          "id": 23,
+          "commonName": {
+            "default": "Canucks"
+          },
+          "placeName": {
+            "default": "Vancouver"
+          },
+          "placeNameWithPreposition": {
+            "default": "Vancouver",
+            "fr": "de Vancouver"
+          },
+          "abbrev": "VAN",
+          "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+          "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
+          "homeSplitSquad": false,
+          "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VAN/20262027/VAN-radio.m3u8",
+          "score": 0
+        }
+      }
+    ]
+  },
+  "goaliesStatusQuote": "0 of 12 confirmed",
+  "goalieStatusText": "NHL Starting Goalies - December 06, 2026\nBetting\nFantasy\nSchedule\nStats\nShows\nNewsletter\nPlayer News\nStarting Goalies\nLine Combos\nTools\nDaily Faceoff is a news site with no direct affiliation to the NHL, or NHLPA\nNHL Starting Goalies:\nSunday, December 6\n0\nof\n12\nconfirmed\nSaturday, December 5\nMonday, December 7\nSan Jose Sharks\nat\nPittsburgh Penguins\n2026-12-06T20:00:00.000Z\nYaroslav Askarov\nUnconfirmed\nShow More\n--\nW-L-OTL:\n8\n-\n11\n-\n1\nGAA:\n3.23\nSV%:\n0.89\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$2,000,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2027\nRFA\n\u2022\nSergei Murashov\nUnconfirmed\nShow More\n--\nW-L-OTL:\n3\n-\n7\n-\n1\nGAA:\n3.38\nSV%:\n0.887\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$936,110\n\u2022\nLength\n3 years\n\u2022\nExpires\n2027\nRFA\n\u2022\nNashville Predators\nat\nSt Louis Blues\n2026-12-06T22:00:00.000Z\nJustus Annunen\nUnconfirmed\nShow More\n--\nW-L-OTL:\n5\n-\n2\n-\n0\nGAA:\n3.66\nSV%:\n0.878\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$1,250,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2028\nUFA\n\u2022\nJoel Hofer\nUnconfirmed\nShow More\n--\nW-L-OTL:\n12\n-\n7\n-\n2\nGAA:\n2.28\nSV%:\n0.92\nSO:\n3\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$3,400,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2027\nRFA\n\u2022\nOttawa Senators\nat\nMontreal Canadiens\n2026-12-07T00:00:00.000Z\nSamuel Ersson\nUnconfirmed\nShow More\n--\nW-L-OTL:\n3\n-\n4\n-\n3\nGAA:\n3.39\nSV%:\n0.876\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$2,200,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2028\nUFA\n\u2022\nJakub Dobes\nUnconfirmed\nShow More\n--\nW-L-OTL:\n4\n-\n5\n-\n2\nGAA:\n3.59\nSV%:\n0.859\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$965,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2027\nRFA\n\u2022\nEdmonton Oilers\nat\nChicago Blackhawks\n2026-12-07T00:00:00.000Z\nDevon Levi\nUnconfirmed\nShow More\n--\nW-L-OTL:\n13\n-\n4\n-\n0\nGAA:\n2.75\nSV%:\n0.897\nSO:\n1\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$812,500\n\u2022\nLength\n2 years\n\u2022\nExpires\n2027\nRFA\n\u2022\nSpencer Knight\nUnconfirmed\nShow More\n--\nW-L-OTL:\n10\n-\n12\n-\n1\nGAA:\n3.31\nSV%:\n0.891\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$5,833,333\n\u2022\nLength\n3 years\n\u2022\nExpires\n2029\nUFA\n\u2022\nWinnipeg Jets\nat\nAnaheim Ducks\n2026-12-07T01:00:00.000Z\nStuart Skinner\nUnconfirmed\nShow More\n--\nW-L-OTL:\n9\n-\n6\n-\n5\nGAA:\n3.2\nSV%:\n0.888\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$3,750,000\n\u2022\nLength\n2 years\n\u2022\nExpires\n2028\nUFA\n\u2022\nLukas Dostal\nUnconfirmed\nShow More\n--\nW-L-OTL:\n5\n-\n8\n-\n1\nGAA:\n3.97\nSV%:\n0.851\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$6,500,000\n\u2022\nLength\n5 years\n\u2022\nExpires\n2030\nUFA\n\u2022\nBuffalo Sabres\nat\nSeattle Kraken\n2026-12-07T01:00:00.000Z\nUkko-Pekka Luukkonen\nUnconfirmed\nShow More\n--\nW-L-OTL:\n9\n-\n5\n-\n3\nGAA:\n3.17\nSV%:\n0.887\nSO:\n1\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$4,750,000\n\u2022\nLength\n5 years\n\u2022\nExpires\n2029\nUFA\n\u2022\nJoey Daccord\nUnconfirmed\nShow More\n--\nW-L-OTL:\n6\n-\n7\n-\n1\nGAA:\n3.7\nSV%:\n0.876\nSO:\n0\nLine Combos\n|\nNews\n|\nStats\n|\nSchedule\nCap\n$5,000,000\n\u2022\nLength\n5 years\n\u2022\nExpires\n2030\nUFA\n\u2022\n",
+  "forecastInputs": "reports/model/pred.out; first rounded goal rates, inherited uncalibrated ratings; fresh 5v5/GSAx snapshot does not establish completion freshness",
+  "calibration": "No upward correction from supplied small mixed-sport settled sample; used only as a bias caution, never team evidence.",
+  "previousGoalies": {
+    "ott_previous": {
+      "start": "2026-12-06T00:00:00Z",
+      "state": "OFF",
+      "teams": {
+        "awayTeam": [
+          {
+            "name": {
+              "default": "D. Hildeby"
+            },
+            "starter": false,
+            "toi": "00:00",
+            "saveShotsAgainst": "0/0"
+          },
+          {
+            "name": {
+              "default": "A. Vasilevskiy",
+              "cs": "A. Vasilevskij",
+              "fi": "A. Vasilevski",
+              "sk": "A. Vasilevskij"
+            },
+            "starter": true,
+            "toi": "59:14",
+            "saveShotsAgainst": "13/16"
+          }
+        ],
+        "homeTeam": [
+          {
+            "name": {
+              "default": "S. Ersson"
+            },
+            "starter": false,
+            "toi": "00:00",
+            "saveShotsAgainst": "0/0"
+          },
+          {
+            "name": {
+              "default": "L. Ullmark"
+            },
+            "starter": true,
+            "toi": "60:00",
+            "saveShotsAgainst": "27/27"
+          }
+        ]
+      }
+    },
+    "wpg_previous": {
+      "start": "2026-12-06T00:00:00Z",
+      "state": "OFF",
+      "teams": {
+        "awayTeam": [
+          {
+            "name": {
+              "default": "N. Daws"
+            },
+            "starter": true,
+            "toi": "57:51",
+            "saveShotsAgainst": "30/33"
+          },
+          {
+            "name": {
+              "default": "S. Skinner"
+            },
+            "starter": false,
+            "toi": "00:00",
+            "saveShotsAgainst": "0/0"
+          }
+        ],
+        "homeTeam": [
+          {
+            "name": {
+              "default": "A. Hill"
+            },
+            "starter": false,
+            "toi": "00:00",
+            "saveShotsAgainst": "0/0"
+          },
+          {
+            "name": {
+              "default": "C. Hart"
+            },
+            "starter": true,
+            "toi": "59:31",
+            "saveShotsAgainst": "19/21"
+          }
+        ]
+      }
+    }
+  }
+}

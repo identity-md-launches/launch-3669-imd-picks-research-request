@@ -1,0 +1,1647 @@
+{
+  "method": "final-review-sensitivity/1",
+  "events": [
+    {
+      "event": 1,
+      "baseRates": {
+        "home": 3.8059769816919466,
+        "away": 2.978057419671176
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.58,
+          "interval": [
+            0.466,
+            0.727
+          ],
+          "rawCentre": 0.597520398286943,
+          "scenarioRange": [
+            0.5463284548737939,
+            0.6466075051048287
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.35,
+          "interval": [
+            0.232,
+            0.485
+          ],
+          "rawCentre": 0.3575349923829283,
+          "scenarioRange": [
+            0.3120336892457404,
+            0.4045423915111323
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.224088,
+          "interval": [
+            0.091,
+            0.32
+          ],
+          "rawCentre": 0.20408814427275507,
+          "scenarioRange": [
+            0.17196539863056992,
+            0.23958608775973717
+          ]
+        },
+        "over5.5": {
+          "p": 0.6,
+          "interval": [
+            0.52,
+            0.747
+          ],
+          "rawCentre": 0.6554121685327612,
+          "scenarioRange": [
+            0.6444579168454272,
+            0.6662196382032506
+          ]
+        },
+        "over6.5": {
+          "p": 0.527648,
+          "interval": [
+            0.456,
+            0.638
+          ],
+          "rawCentre": 0.5476475739675063,
+          "scenarioRange": [
+            0.536767337925914,
+            0.5579065171214497
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.742239079267678,
+          "awayRate": 2.920877703213153,
+          "probabilities": {
+            "home_ml": 0.6335799489714176,
+            "home_minus1.5": 0.390526626569011,
+            "away_minus1.5": 0.17955173633310795,
+            "over5.5": 0.6542187332279208,
+            "over6.5": 0.5453197871123922
+          }
+        },
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.59,
+          "awayRate": 3.04,
+          "probabilities": {
+            "home_ml": 0.590622993897525,
+            "home_minus1.5": 0.35061124333208604,
+            "away_minus1.5": 0.2083198914292667,
+            "over5.5": 0.6495705167003554,
+            "over6.5": 0.5415073381667427
+          }
+        },
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4377609207323223,
+          "awayRate": 3.159122296786847,
+          "probabilities": {
+            "home_ml": 0.5463284548737939,
+            "home_minus1.5": 0.3120336892457404,
+            "away_minus1.5": 0.23958608775973717,
+            "over5.5": 0.6448843015687041,
+            "over6.5": 0.5372287611784231
+          }
+        },
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.742239079267678,
+          "awayRate": 2.917877703213153,
+          "probabilities": {
+            "home_ml": 0.6340803650296971,
+            "home_minus1.5": 0.39094419723809565,
+            "away_minus1.5": 0.17918443860405206,
+            "over5.5": 0.653799230470255,
+            "over6.5": 0.5448501876529036
+          }
+        },
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.59,
+          "awayRate": 3.037,
+          "probabilities": {
+            "home_ml": 0.591130362996183,
+            "home_minus1.5": 0.351007116580975,
+            "away_minus1.5": 0.20792630458330894,
+            "over5.5": 0.6491475605644221,
+            "over6.5": 0.5410418893853723
+          }
+        },
+        {
+          "awayGoalie": "Yaroslav Askarov",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4377609207323223,
+          "awayRate": 3.156122296786847,
+          "probabilities": {
+            "home_ml": 0.546836301564155,
+            "home_minus1.5": 0.3124048940719435,
+            "away_minus1.5": 0.23916858991988338,
+            "over5.5": 0.6444579168454272,
+            "over6.5": 0.536767337925914
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.829039079267678,
+          "awayRate": 2.920877703213153,
+          "probabilities": {
+            "home_ml": 0.6461136052103624,
+            "home_minus1.5": 0.4041204706462582,
+            "away_minus1.5": 0.17232291193817958,
+            "over5.5": 0.6662196382032506,
+            "over6.5": 0.5579065171214497
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.6768,
+          "awayRate": 3.04,
+          "probabilities": {
+            "home_ml": 0.6039127766486243,
+            "home_minus1.5": 0.36405999810313117,
+            "away_minus1.5": 0.20024521423341288,
+            "over5.5": 0.6616722264840176,
+            "over6.5": 0.5542512390802466
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Arturs Silovs",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.5245609207323225,
+          "awayRate": 3.159122296786847,
+          "probabilities": {
+            "home_ml": 0.5602452442231849,
+            "home_minus1.5": 0.3252022035067725,
+            "away_minus1.5": 0.2306601182848205,
+            "over5.5": 0.657086160315268,
+            "over6.5": 0.5501535465014851
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.829039079267678,
+          "awayRate": 2.917877703213153,
+          "probabilities": {
+            "home_ml": 0.6466075051048287,
+            "home_minus1.5": 0.4045423915111323,
+            "away_minus1.5": 0.17196539863056992,
+            "over5.5": 0.6658092930431116,
+            "over6.5": 0.5574412172493787
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.6768,
+          "awayRate": 3.037,
+          "probabilities": {
+            "home_ml": 0.60441545960544,
+            "home_minus1.5": 0.36446161151552103,
+            "away_minus1.5": 0.1998611668450317,
+            "over5.5": 0.6612583703822498,
+            "over6.5": 0.5537898292376634
+          }
+        },
+        {
+          "awayGoalie": "Alex Nedeljkovic",
+          "homeGoalie": "Sergei Murashov",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.5245609207323225,
+          "awayRate": 3.156122296786847,
+          "probabilities": {
+            "home_ml": 0.5607504587681578,
+            "home_minus1.5": 0.325580396930205,
+            "away_minus1.5": 0.23025170120432667,
+            "over5.5": 0.656668813985247,
+            "over6.5": 0.5496959342229755
+          }
+        }
+      ]
+    },
+    {
+      "event": 2,
+      "baseRates": {
+        "home": 3.0117123814608386,
+        "away": 2.8474700598802394
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.59,
+          "interval": [
+            0.398,
+            0.759
+          ],
+          "rawCentre": 0.580053694095997,
+          "scenarioRange": [
+            0.47847698906742253,
+            0.6783297940911283
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.349911,
+          "interval": [
+            0.17,
+            0.498
+          ],
+          "rawCentre": 0.32991103475064676,
+          "scenarioRange": [
+            0.2501730218940947,
+            0.4170482217948844
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.227333,
+          "interval": [
+            0.061,
+            0.364
+          ],
+          "rawCentre": 0.20733274819648134,
+          "scenarioRange": [
+            0.14126379924119986,
+            0.2832221884185816
+          ]
+        },
+        "over5.5": {
+          "p": 0.529731,
+          "interval": [
+            0.412,
+            0.686
+          ],
+          "rawCentre": 0.5497310754301853,
+          "scenarioRange": [
+            0.4921103958936239,
+            0.6058863057506126
+          ]
+        },
+        "over6.5": {
+          "p": 0.4,
+          "interval": [
+            0.302,
+            0.576
+          ],
+          "rawCentre": 0.4387321995315018,
+          "scenarioRange": [
+            0.3820475801464294,
+            0.495268684038358
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.9895315047415663,
+          "awayRate": 2.6338988023952097,
+          "probabilities": {
+            "home_ml": 0.5642633166315694,
+            "home_minus1.5": 0.3081762959279462,
+            "away_minus1.5": 0.21124042955731756,
+            "over5.5": 0.4921103958936239,
+            "over6.5": 0.3824433692811385
+          }
+        },
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.11,
+          "awayRate": 2.52,
+          "probabilities": {
+            "home_ml": 0.6057594487896959,
+            "home_minus1.5": 0.3437138646407654,
+            "away_minus1.5": 0.1835208602953575,
+            "over5.5": 0.4932220943803118,
+            "over6.5": 0.38248371922056923
+          }
+        },
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.2304684952584335,
+          "awayRate": 2.406101197604791,
+          "probabilities": {
+            "home_ml": 0.6460659267924295,
+            "home_minus1.5": 0.38057776101637036,
+            "away_minus1.5": 0.1580117347038931,
+            "over5.5": 0.49433297590175584,
+            "over6.5": 0.3820475801464294
+          }
+        },
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.9895315047415663,
+          "awayRate": 3.1134988023952097,
+          "probabilities": {
+            "home_ml": 0.47847698906742253,
+            "home_minus1.5": 0.2501730218940947,
+            "away_minus1.5": 0.2832221884185816,
+            "over5.5": 0.5707241526706025,
+            "over6.5": 0.4603302320231774
+          }
+        },
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.11,
+          "awayRate": 2.9996,
+          "probabilities": {
+            "home_ml": 0.5191583678042201,
+            "home_minus1.5": 0.2814753466945378,
+            "away_minus1.5": 0.25205125353854246,
+            "over5.5": 0.5717600598433494,
+            "over6.5": 0.4613917043093872
+          }
+        },
+        {
+          "awayGoalie": "Juuse Saros",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.2304684952584335,
+          "awayRate": 2.8857011976047904,
+          "probabilities": {
+            "home_ml": 0.559597928165142,
+            "home_minus1.5": 0.31439140739559346,
+            "away_minus1.5": 0.2226860888204211,
+            "over5.5": 0.5727947317516959,
+            "over6.5": 0.4620124223071524
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.204131504741566,
+          "awayRate": 2.6338988023952097,
+          "probabilities": {
+            "home_ml": 0.6003664626349836,
+            "home_minus1.5": 0.34361624076597425,
+            "away_minus1.5": 0.1903344916035614,
+            "over5.5": 0.5279662798201317,
+            "over6.5": 0.41636362548058775
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.3245999999999998,
+          "awayRate": 2.52,
+          "probabilities": {
+            "home_ml": 0.6400816761210274,
+            "home_minus1.5": 0.37982180642327396,
+            "away_minus1.5": 0.16471354049924117,
+            "over5.5": 0.5290478780671138,
+            "over6.5": 0.4160510104740564
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Joel Hofer",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4450684952584334,
+          "awayRate": 2.406101197604791,
+          "probabilities": {
+            "home_ml": 0.6783297940911283,
+            "home_minus1.5": 0.4170482217948844,
+            "away_minus1.5": 0.14126379924119986,
+            "over5.5": 0.5301284499524483,
+            "over6.5": 0.41531600933380247
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.204131504741566,
+          "awayRate": 3.1134988023952097,
+          "probabilities": {
+            "home_ml": 0.5154514280717729,
+            "home_minus1.5": 0.28223040457312687,
+            "away_minus1.5": 0.2583189560261326,
+            "over5.5": 0.6039008675238742,
+            "over6.5": 0.49433499119216745
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.3245999999999998,
+          "awayRate": 2.9996,
+          "probabilities": {
+            "home_ml": 0.5552152836690446,
+            "home_minus1.5": 0.3146331212440098,
+            "away_minus1.5": 0.22904533845278421,
+            "over5.5": 0.6048942694299659,
+            "over6.5": 0.49500236412199433
+          }
+        },
+        {
+          "awayGoalie": "Justus Annunen",
+          "homeGoalie": "Jordan Binnington",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4450684952584334,
+          "awayRate": 2.8857011976047904,
+          "probabilities": {
+            "home_ml": 0.5943958520903444,
+            "home_minus1.5": 0.3484070601158099,
+            "away_minus1.5": 0.20161632960330603,
+            "over5.5": 0.6058863057506126,
+            "over6.5": 0.495268684038358
+          }
+        }
+      ]
+    },
+    {
+      "event": 3,
+      "baseRates": {
+        "home": 2.760812907360536,
+        "away": 2.8082297385025394
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.498419,
+          "interval": [
+            0.335,
+            0.622
+          ],
+          "rawCentre": 0.47841869022896366,
+          "scenarioRange": [
+            0.4155358083699231,
+            0.5415726730922887
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.261196,
+          "interval": [
+            0.116,
+            0.368
+          ],
+          "rawCentre": 0.2411956852799843,
+          "scenarioRange": [
+            0.19699246708920395,
+            0.287417368687895
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.293916,
+          "interval": [
+            0.144,
+            0.406
+          ],
+          "rawCentre": 0.2739161491193739,
+          "scenarioRange": [
+            0.22456827374247051,
+            0.32504173945573034
+          ]
+        },
+        "over5.5": {
+          "p": 0.5,
+          "interval": [
+            0.337,
+            0.622
+          ],
+          "rawCentre": 0.4818629038672426,
+          "scenarioRange": [
+            0.4177691819203978,
+            0.5417285633845733
+          ]
+        },
+        "over6.5": {
+          "p": 0.393508,
+          "interval": [
+            0.233,
+            0.512
+          ],
+          "rawCentre": 0.3735083525179077,
+          "scenarioRange": [
+            0.3137242526200358,
+            0.43122599595715916
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.580432516294422,
+          "awayRate": 2.6476708104598976,
+          "probabilities": {
+            "home_ml": 0.4873136614076586,
+            "home_minus1.5": 0.24007185416918198,
+            "away_minus1.5": 0.2588072761907158,
+            "over5.5": 0.42399626262543466,
+            "over6.5": 0.3193878331080846
+          }
+        },
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.5760152156426455,
+          "awayRate": 2.643177642878294,
+          "probabilities": {
+            "home_ml": 0.48731636253388977,
+            "home_minus1.5": 0.23988460814725568,
+            "away_minus1.5": 0.25860739299293967,
+            "over5.5": 0.4224403434406575,
+            "over6.5": 0.3179703278890182
+          }
+        },
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.5627633136873147,
+          "awayRate": 2.6296981401334816,
+          "probabilities": {
+            "home_ml": 0.4873244360663898,
+            "home_minus1.5": 0.23932028063651595,
+            "away_minus1.5": 0.2580050677259247,
+            "over5.5": 0.4177691819203978,
+            "over6.5": 0.3137242526200358
+          }
+        },
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.580432516294422,
+          "awayRate": 3.048270810459898,
+          "probabilities": {
+            "home_ml": 0.41576486820428377,
+            "home_minus1.5": 0.1977448521798721,
+            "away_minus1.5": 0.32504173945573034,
+            "over5.5": 0.49300274074609873,
+            "over6.5": 0.382869164332045
+          }
+        },
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.5760152156426455,
+          "awayRate": 3.0437776428782937,
+          "probabilities": {
+            "home_ml": 0.4157078307885965,
+            "home_minus1.5": 0.19755730838874347,
+            "away_minus1.5": 0.324890713572423,
+            "over5.5": 0.49149453181623287,
+            "over6.5": 0.38142361318458373
+          }
+        },
+        {
+          "awayGoalie": "Linus Ullmark",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.5627633136873147,
+          "awayRate": 3.030298140133482,
+          "probabilities": {
+            "home_ml": 0.4155358083699231,
+            "home_minus1.5": 0.19699246708920395,
+            "away_minus1.5": 0.3244355767329752,
+            "over5.5": 0.4869610782583162,
+            "over6.5": 0.37708780581869755
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.873832516294422,
+          "awayRate": 2.6476708104598976,
+          "probabilities": {
+            "home_ml": 0.5413737866774712,
+            "home_minus1.5": 0.287417368687895,
+            "away_minus1.5": 0.22537849300771226,
+            "over5.5": 0.47476335147191734,
+            "over6.5": 0.3662916133068572
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.8694152156426456,
+          "awayRate": 2.643177642878294,
+          "probabilities": {
+            "home_ml": 0.5414233365465956,
+            "home_minus1.5": 0.28726417289464434,
+            "away_minus1.5": 0.22517654016947997,
+            "over5.5": 0.47323849361235365,
+            "over6.5": 0.36485036748087163
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jacob Fowler",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.856163313687315,
+          "awayRate": 2.6296981401334816,
+          "probabilities": {
+            "home_ml": 0.5415726730922887,
+            "home_minus1.5": 0.2868024097421329,
+            "away_minus1.5": 0.22456827374247051,
+            "over5.5": 0.4686564122972925,
+            "over6.5": 0.3605288984298238
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.873832516294422,
+          "awayRate": 3.048270810459898,
+          "probabilities": {
+            "home_ml": 0.4692385974782049,
+            "home_minus1.5": 0.24024015183718006,
+            "away_minus1.5": 0.2871530034327342,
+            "over5.5": 0.5417285633845733,
+            "over6.5": 0.43122599595715916
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.8694152156426456,
+          "awayRate": 3.0437776428782937,
+          "probabilities": {
+            "home_ml": 0.4692272310467728,
+            "home_minus1.5": 0.24007665168929368,
+            "away_minus1.5": 0.28698994974265296,
+            "over5.5": 0.5402782465997266,
+            "over6.5": 0.4297891015171574
+          }
+        },
+        {
+          "awayGoalie": "Samuel Ersson",
+          "homeGoalie": "Jakub Dobes",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.856163313687315,
+          "awayRate": 3.030298140133482,
+          "probabilities": {
+            "home_ml": 0.46919290981387546,
+            "home_minus1.5": 0.23958415104872657,
+            "away_minus1.5": 0.28649878497716397,
+            "over5.5": 0.5359153688604471,
+            "over6.5": 0.42547552060486
+          }
+        }
+      ]
+    },
+    {
+      "event": 4,
+      "baseRates": {
+        "home": 2.36207399135831,
+        "away": 3.623764388123208
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.32,
+          "interval": [
+            0.174,
+            0.417
+          ],
+          "rawCentre": 0.2986139765932484,
+          "scenarioRange": [
+            0.2541019985765297,
+            0.3364413641836383
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.148725,
+          "interval": [
+            0.026,
+            0.229
+          ],
+          "rawCentre": 0.12872491492013324,
+          "scenarioRange": [
+            0.10676613773821153,
+            0.14802423989487543
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.42,
+          "interval": [
+            0.318,
+            0.58
+          ],
+          "rawCentre": 0.4428756865170231,
+          "scenarioRange": [
+            0.3985622849550744,
+            0.4994207081433389
+          ]
+        },
+        "over5.5": {
+          "p": 0.525091,
+          "interval": [
+            0.421,
+            0.68
+          ],
+          "rawCentre": 0.5450908182397188,
+          "scenarioRange": [
+            0.5017565398296296,
+            0.5994036012997261
+          ]
+        },
+        "over6.5": {
+          "p": 0.448861,
+          "interval": [
+            0.308,
+            0.562
+          ],
+          "rawCentre": 0.42886113238016516,
+          "scenarioRange": [
+            0.38831617907470334,
+            0.4813377644161117
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Devon Levi",
+          "homeGoalie": "Spencer Knight",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.37,
+          "awayRate": 3.59,
+          "probabilities": {
+            "home_ml": 0.2951028147408632,
+            "home_minus1.5": 0.12686906010882038,
+            "away_minus1.5": 0.4469309515456416,
+            "over5.5": 0.5478742088489962,
+            "over6.5": 0.43141242009607333
+          }
+        },
+        {
+          "awayGoalie": "Devon Levi",
+          "homeGoalie": "Drew Commesso",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.37,
+          "awayRate": 3.5072,
+          "probabilities": {
+            "home_ml": 0.3065347695211625,
+            "home_minus1.5": 0.13259021983093655,
+            "away_minus1.5": 0.43305092830783426,
+            "over5.5": 0.5343996672539428,
+            "over6.5": 0.4186893868191197
+          }
+        },
+        {
+          "awayGoalie": "Devon Levi",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": -0.3,
+          "homeRate": 2.37,
+          "awayRate": 3.3106,
+          "probabilities": {
+            "home_ml": 0.33510998799537256,
+            "home_minus1.5": 0.14711726000244815,
+            "away_minus1.5": 0.39967866879759295,
+            "over5.5": 0.5017565398296296,
+            "over6.5": 0.38831617907470334
+          }
+        },
+        {
+          "awayGoalie": "Devon Levi",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.37,
+          "awayRate": 3.6106,
+          "probabilities": {
+            "home_ml": 0.292313352071694,
+            "home_minus1.5": 0.12548080917549237,
+            "away_minus1.5": 0.4503656749229505,
+            "over5.5": 0.5511992538453296,
+            "over6.5": 0.4345696551400725
+          }
+        },
+        {
+          "awayGoalie": "Devon Levi",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.3,
+          "homeRate": 2.37,
+          "awayRate": 3.9105999999999996,
+          "probabilities": {
+            "home_ml": 0.2541019985765297,
+            "home_minus1.5": 0.10676613773821153,
+            "away_minus1.5": 0.4994207081433389,
+            "over5.5": 0.5982761491394519,
+            "over6.5": 0.4800759698102441
+          }
+        },
+        {
+          "awayGoalie": "Tristan Jarry",
+          "homeGoalie": "Spencer Knight",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.3774,
+          "awayRate": 3.59,
+          "probabilities": {
+            "home_ml": 0.2963575938637438,
+            "home_minus1.5": 0.12768556388386654,
+            "away_minus1.5": 0.44578190973586995,
+            "over5.5": 0.5490699228117805,
+            "over6.5": 0.4326871668642528
+          }
+        },
+        {
+          "awayGoalie": "Tristan Jarry",
+          "homeGoalie": "Drew Commesso",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.3774,
+          "awayRate": 3.5072,
+          "probabilities": {
+            "home_ml": 0.3078131769259144,
+            "home_minus1.5": 0.13343298004639323,
+            "away_minus1.5": 0.4319097439120907,
+            "over5.5": 0.5356108980577774,
+            "over6.5": 0.4199639526621824
+          }
+        },
+        {
+          "awayGoalie": "Tristan Jarry",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": -0.3,
+          "homeRate": 2.3774,
+          "awayRate": 3.3106,
+          "probabilities": {
+            "home_ml": 0.3364413641836383,
+            "home_minus1.5": 0.14802423989487543,
+            "away_minus1.5": 0.3985622849550744,
+            "over5.5": 0.5030004103185246,
+            "over6.5": 0.38958406001355766
+          }
+        },
+        {
+          "awayGoalie": "Tristan Jarry",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 2.3774,
+          "awayRate": 3.6106,
+          "probabilities": {
+            "home_ml": 0.2935621524361125,
+            "home_minus1.5": 0.12629085647529045,
+            "away_minus1.5": 0.44921491067775143,
+            "over5.5": 0.5523909586204869,
+            "over6.5": 0.43584421269929
+          }
+        },
+        {
+          "awayGoalie": "Tristan Jarry",
+          "homeGoalie": "Spencer Martin",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.3,
+          "homeRate": 2.3774,
+          "awayRate": 3.9105999999999996,
+          "probabilities": {
+            "home_ml": 0.2552603542230753,
+            "home_minus1.5": 0.10748573174046781,
+            "away_minus1.5": 0.4982549350978,
+            "over5.5": 0.5994036012997261,
+            "over6.5": 0.4813377644161117
+          }
+        }
+      ]
+    },
+    {
+      "event": 5,
+      "baseRates": {
+        "home": 3.742376210224773,
+        "away": 3.5081288406218083
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.587212,
+          "interval": [
+            0.45,
+            0.743
+          ],
+          "rawCentre": 0.6072116104402172,
+          "scenarioRange": [
+            0.5444445403659784,
+            0.6629648481559035
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.393886,
+          "interval": [
+            0.24,
+            0.507
+          ],
+          "rawCentre": 0.3738862237979678,
+          "scenarioRange": [
+            0.3200787720435713,
+            0.4261505749681956
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.222855,
+          "interval": [
+            0.084,
+            0.33
+          ],
+          "rawCentre": 0.20285487198482388,
+          "scenarioRange": [
+            0.16466107017766807,
+            0.24931883553433756
+          ]
+        },
+        "over5.5": {
+          "p": 0.693108,
+          "interval": [
+            0.622,
+            0.808
+          ],
+          "rawCentre": 0.7131078079550252,
+          "scenarioRange": [
+            0.7026000160110736,
+            0.7274277607204791
+          ]
+        },
+        "over6.5": {
+          "p": 0.591118,
+          "interval": [
+            0.5,
+            0.707
+          ],
+          "rawCentre": 0.6111175865426045,
+          "scenarioRange": [
+            0.5999659526763659,
+            0.6266545036146062
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.74,
+          "awayRate": 3.46,
+          "probabilities": {
+            "home_ml": 0.5444445403659784,
+            "home_minus1.5": 0.3200787720435713,
+            "away_minus1.5": 0.24931883553433756,
+            "over5.5": 0.7241025472734468,
+            "over6.5": 0.6245830249959209
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.889695048408991,
+          "awayRate": 3.3196748463751273,
+          "probabilities": {
+            "home_ml": 0.5898372821114921,
+            "home_minus1.5": 0.3596568731632923,
+            "away_minus1.5": 0.21618248193971681,
+            "over5.5": 0.7252288976774877,
+            "over6.5": 0.625229317435078
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.039390096817982,
+          "awayRate": 3.1793496927502556,
+          "probabilities": {
+            "home_ml": 0.6340088687263327,
+            "home_minus1.5": 0.4006898834702268,
+            "away_minus1.5": 0.18560794089486699,
+            "over5.5": 0.7263520184320471,
+            "over6.5": 0.6254594912416466
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.74,
+          "awayRate": 3.3245999999999998,
+          "probabilities": {
+            "home_ml": 0.5664356200532801,
+            "home_minus1.5": 0.3367600629023927,
+            "away_minus1.5": 0.23126647850321613,
+            "over5.5": 0.7074659717642904,
+            "over6.5": 0.6055165890778715
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.889695048408991,
+          "awayRate": 3.184274846375127,
+          "probabilities": {
+            "home_ml": 0.6117724557660901,
+            "home_minus1.5": 0.3774002067227629,
+            "away_minus1.5": 0.1991837669821833,
+            "over5.5": 0.7086389216006317,
+            "over6.5": 0.6059495867792353
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.039390096817982,
+          "awayRate": 3.0439496927502554,
+          "probabilities": {
+            "home_ml": 0.6555928449530286,
+            "home_minus1.5": 0.41935369656660876,
+            "away_minus1.5": 0.16978141541562983,
+            "over5.5": 0.7098086536567123,
+            "over6.5": 0.6059527848235388
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.74,
+          "awayRate": 3.286,
+          "probabilities": {
+            "home_ml": 0.5727535063052324,
+            "home_minus1.5": 0.3416290387929075,
+            "away_minus1.5": 0.22618216195444293,
+            "over5.5": 0.7026000160110736,
+            "over6.5": 0.5999659526763659
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.889695048408991,
+          "awayRate": 3.1456748463751274,
+          "probabilities": {
+            "home_ml": 0.6180479903416339,
+            "home_minus1.5": 0.3825657450048283,
+            "away_minus1.5": 0.1944161300698271,
+            "over5.5": 0.7037862051661844,
+            "over6.5": 0.6003339016125091
+          }
+        },
+        {
+          "awayGoalie": "Stuart Skinner",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.039390096817982,
+          "awayRate": 3.0053496927502557,
+          "probabilities": {
+            "home_ml": 0.6617414092412587,
+            "home_minus1.5": 0.4247726958046162,
+            "away_minus1.5": 0.16536197807648167,
+            "over5.5": 0.7049691832057196,
+            "over6.5": 0.6002687195369227
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.749,
+          "awayRate": 3.46,
+          "probabilities": {
+            "home_ml": 0.5458366388253673,
+            "home_minus1.5": 0.3213873681027515,
+            "away_minus1.5": 0.24838882479142474,
+            "over5.5": 0.7251844940392409,
+            "over6.5": 0.6258018298846677
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.898695048408991,
+          "awayRate": 3.3196748463751273,
+          "probabilities": {
+            "home_ml": 0.5911717021726849,
+            "home_minus1.5": 0.3609965708546494,
+            "away_minus1.5": 0.2153390130944842,
+            "over5.5": 0.7263077422945259,
+            "over6.5": 0.6264351080708841
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Lukas Dostal",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.0483900968179825,
+          "awayRate": 3.1793496927502556,
+          "probabilities": {
+            "home_ml": 0.6352707884153695,
+            "home_minus1.5": 0.4020466286362786,
+            "away_minus1.5": 0.18485185746199226,
+            "over5.5": 0.7274277607204791,
+            "over6.5": 0.6266545036146062
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.749,
+          "awayRate": 3.3245999999999998,
+          "probabilities": {
+            "home_ml": 0.5678158182888277,
+            "home_minus1.5": 0.33809755598040503,
+            "away_minus1.5": 0.23037545293175982,
+            "over5.5": 0.70859267812636,
+            "over6.5": 0.6067624464246106
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.898695048408991,
+          "awayRate": 3.184274846375127,
+          "probabilities": {
+            "home_ml": 0.6130857911861605,
+            "home_minus1.5": 0.37876309924672424,
+            "away_minus1.5": 0.19838167486659833,
+            "over5.5": 0.709762537237529,
+            "over6.5": 0.6071828884712279
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Ville Husso",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.0483900968179825,
+          "awayRate": 3.0439496927502554,
+          "probabilities": {
+            "home_ml": 0.6568254547661778,
+            "home_minus1.5": 0.42072726258043663,
+            "away_minus1.5": 0.16906808363574444,
+            "over5.5": 0.7109291772296428,
+            "over6.5": 0.607175936548749
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.0,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.749,
+          "awayRate": 3.286,
+          "probabilities": {
+            "home_ml": 0.5741294178803436,
+            "home_minus1.5": 0.3429744560225932,
+            "away_minus1.5": 0.22530267178872673,
+            "over5.5": 0.7037394389153472,
+            "over6.5": 0.6012191707027835
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.898695048408991,
+          "awayRate": 3.1456748463751274,
+          "probabilities": {
+            "home_ml": 0.6193544410632418,
+            "home_minus1.5": 0.38393484779554976,
+            "away_minus1.5": 0.19362616495613352,
+            "over5.5": 0.7049225437537927,
+            "over6.5": 0.6015747168866925
+          }
+        },
+        {
+          "awayGoalie": "Nico Daws",
+          "homeGoalie": "Laurent Brossoit",
+          "fatigue": 0.08,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 4.0483900968179825,
+          "awayRate": 3.0053496927502557,
+          "probabilities": {
+            "home_ml": 0.6629648481559035,
+            "home_minus1.5": 0.4261505749681956,
+            "away_minus1.5": 0.16466107017766807,
+            "over5.5": 0.7061024357878161,
+            "over6.5": 0.6014995859573116
+          }
+        }
+      ]
+    },
+    {
+      "event": 6,
+      "baseRates": {
+        "home": 3.380731301812361,
+        "away": 3.2072423340513017
+      },
+      "estimates": {
+        "home_ml": {
+          "p": 0.515751,
+          "interval": [
+            0.405,
+            0.679
+          ],
+          "rawCentre": 0.5357508017415621,
+          "scenarioRange": [
+            0.48525773283205864,
+            0.5987271068054761
+          ]
+        },
+        "home_minus1.5": {
+          "p": 0.322954,
+          "interval": [
+            0.186,
+            0.432
+          ],
+          "rawCentre": 0.3029539785872186,
+          "scenarioRange": [
+            0.2665306424785891,
+            0.35132518082807257
+          ]
+        },
+        "away_minus1.5": {
+          "p": 0.267109,
+          "interval": [
+            0.117,
+            0.37
+          ],
+          "rawCentre": 0.247108862925751,
+          "scenarioRange": [
+            0.1979904910620813,
+            0.28971846454947026
+          ]
+        },
+        "over5.5": {
+          "p": 0.62166,
+          "interval": [
+            0.507,
+            0.765
+          ],
+          "rawCentre": 0.6416599786239766,
+          "scenarioRange": [
+            0.5874348163506206,
+            0.6841262969800754
+          ]
+        },
+        "over6.5": {
+          "p": 0.513902,
+          "interval": [
+            0.396,
+            0.661
+          ],
+          "rawCentre": 0.5339015808401583,
+          "scenarioRange": [
+            0.47639711132528556,
+            0.580050369845853
+          ]
+        }
+      },
+      "scenarios": [
+        {
+          "awayGoalie": "Ukko-Pekka Luukkonen",
+          "homeGoalie": "Joey Daccord",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.36,
+          "awayRate": 3.2099999999999995,
+          "probabilities": {
+            "home_ml": 0.5250339164976858,
+            "home_minus1.5": 0.29414563345901706,
+            "away_minus1.5": 0.2550616282493866,
+            "over5.5": 0.6410524222305751,
+            "over6.5": 0.5333250402835225
+          }
+        },
+        {
+          "awayGoalie": "Ukko-Pekka Luukkonen",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": -0.3,
+          "homeRate": 3.36,
+          "awayRate": 2.85,
+          "probabilities": {
+            "home_ml": 0.5870773270109342,
+            "home_minus1.5": 0.33964500914024337,
+            "away_minus1.5": 0.2049095179353206,
+            "over5.5": 0.5874348163506206,
+            "over6.5": 0.47639711132528556
+          }
+        },
+        {
+          "awayGoalie": "Ukko-Pekka Luukkonen",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.36,
+          "awayRate": 3.15,
+          "probabilities": {
+            "home_ml": 0.5351969449808925,
+            "home_minus1.5": 0.30138551919175555,
+            "away_minus1.5": 0.2465273663186084,
+            "over5.5": 0.6324113262131325,
+            "over6.5": 0.5240724723019962
+          }
+        },
+        {
+          "awayGoalie": "Ukko-Pekka Luukkonen",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.3,
+          "homeRate": 3.36,
+          "awayRate": 3.4499999999999997,
+          "probabilities": {
+            "home_ml": 0.48525773283205864,
+            "home_minus1.5": 0.2665306424785891,
+            "away_minus1.5": 0.28971846454947026,
+            "over5.5": 0.6743705455864458,
+            "over6.5": 0.5693242209557121
+          }
+        },
+        {
+          "awayGoalie": "Colten Ellis",
+          "homeGoalie": "Joey Daccord",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.3902,
+          "awayRate": 3.2099999999999995,
+          "probabilities": {
+            "home_ml": 0.5299921741705933,
+            "home_minus1.5": 0.29866163457581457,
+            "away_minus1.5": 0.25178398967903287,
+            "over5.5": 0.6453553497401731,
+            "over6.5": 0.5378838683754898
+          }
+        },
+        {
+          "awayGoalie": "Colten Ellis",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": -0.3,
+          "homeRate": 3.3902,
+          "awayRate": 2.85,
+          "probabilities": {
+            "home_ml": 0.5919107324898718,
+            "home_minus1.5": 0.34446380447013397,
+            "away_minus1.5": 0.2020303692489701,
+            "over5.5": 0.5920909912898575,
+            "over6.5": 0.4810637498849228
+          }
+        },
+        {
+          "awayGoalie": "Colten Ellis",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.3902,
+          "awayRate": 3.15,
+          "probabilities": {
+            "home_ml": 0.5401438403522654,
+            "home_minus1.5": 0.3059546287645285,
+            "away_minus1.5": 0.24331171890790615,
+            "over5.5": 0.6367759377426981,
+            "over6.5": 0.528654797107287
+          }
+        },
+        {
+          "awayGoalie": "Colten Ellis",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.3,
+          "homeRate": 3.3902,
+          "awayRate": 3.4499999999999997,
+          "probabilities": {
+            "home_ml": 0.4902263948919391,
+            "home_minus1.5": 0.27082632362779346,
+            "away_minus1.5": 0.28621232679569475,
+            "over5.5": 0.6784187919264796,
+            "over6.5": 0.5737692938238907
+          }
+        },
+        {
+          "awayGoalie": "Alex Lyon",
+          "homeGoalie": "Joey Daccord",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4332,
+          "awayRate": 3.2099999999999995,
+          "probabilities": {
+            "home_ml": 0.5370026364531358,
+            "home_minus1.5": 0.305104919422244,
+            "away_minus1.5": 0.24717608532374183,
+            "over5.5": 0.6514278163376274,
+            "over6.5": 0.5443335240972523
+          }
+        },
+        {
+          "awayGoalie": "Alex Lyon",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": -0.3,
+          "homeRate": 3.4332,
+          "awayRate": 2.85,
+          "probabilities": {
+            "home_ml": 0.5987271068054761,
+            "home_minus1.5": 0.35132518082807257,
+            "away_minus1.5": 0.1979904910620813,
+            "over5.5": 0.5986724752444081,
+            "over6.5": 0.4876794872246855
+          }
+        },
+        {
+          "awayGoalie": "Alex Lyon",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.0,
+          "homeRate": 3.4332,
+          "awayRate": 3.15,
+          "probabilities": {
+            "home_ml": 0.5471352979948,
+            "home_minus1.5": 0.31247153610995193,
+            "away_minus1.5": 0.2387923890758301,
+            "over5.5": 0.6429370194796533,
+            "over6.5": 0.5351397828754019
+          }
+        },
+        {
+          "awayGoalie": "Alex Lyon",
+          "homeGoalie": "Nikke Kokko",
+          "fatigue": 0.04,
+          "awayGoalieStress": 0.0,
+          "homeGoalieStress": 0.3,
+          "homeRate": 3.4332,
+          "awayRate": 3.4499999999999997,
+          "probabilities": {
+            "home_ml": 0.4972631315882256,
+            "home_minus1.5": 0.2769631811907573,
+            "away_minus1.5": 0.28127709346048274,
+            "over5.5": 0.6841262969800754,
+            "over6.5": 0.580050369845853
+          }
+        }
+      ]
+    }
+  ]
+}

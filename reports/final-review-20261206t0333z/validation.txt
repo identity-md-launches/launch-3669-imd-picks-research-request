@@ -1,0 +1,2 @@
+PASS: 1666 checks; 6 ordered events, 24 binary markets / 48 outcomes, exact picks/alternatives and 48 Markdown rows matched; source pairs, conservative EV, settlement splits, no-vig probabilities, timing and ranks verified locally.
+Limits: no claim of independent source truth, calibrated interval coverage, executable availability or forecast accuracy.

@@ -1,0 +1,135 @@
+{
+  "stakeQuote": "Winner (Incl. Overtime and Penalties)\nPittsburgh Penguins\n1.69\nSan Jose Sharks\n2.13\nTotal (Incl. Overtime and Penalties)\nTable\nAll\nOver\nUnder\n4.5\n1.15\n4.5\n4.90\n5.5\n1.47\n5.5\n2.55\n6.5\n1.75\n6.5\n2.00\n7.5\n2.75\n7.5\n1.42\n8.5\n3.60\n8.5\n1.26\nHandicap (Incl. Overtime and Penalties)\nTable\nAll\nPittsburgh Penguins\nSan Jose Sharks\n-1.5\n2.55\n1.5\n1.48\n-2.5\n3.50\n2.5\n1.27\n-3.5\n6.60\n3.5\n1.09\n",
+  "stakeQuoteSource": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+  "stakeObservedAt": "2026-12-06T03:39:50Z",
+  "rules": [
+    {
+      "book": "DraftKings",
+      "url": "https://boothillcasino.com/wp-content/uploads/2026/10/KS-DKE-House-Rules-v13.0-EN-CLEAN-9.2.26.pdf",
+      "page": 115,
+      "quote": "General Hockey Settlement Rules  All Hockey markets include overtime statistics for settlement purposes, unless: (i) the market's header denotes that overtime is not included for settlement purposes, including, but not limited to, \u201cExcl OT\u201d, \u201cRegulation Time\u201d or \u201c60 minutes\u201d in the market header in which case overtime and shootout statistics are not included for settlement purposes or (ii) the Game does not finish in a tie score at the end of regulation Game time, but overtime is played for aggregate scoring purposes, in which case bets on such Game will be settled excluding overtime statistics.  Except for bets on National Collegiate Athletic Association Hockey Games and bets that exclude overtime statistics for settlement purposes, if a Game is decided by a penalty shootout, one goal will be added to the winning team's end of regulation score and the Game's total goals for settlement purposes.  ",
+      "method": "literal PDF text operators decompressed with Python stdlib; punctuation octal escapes decoded; paragraph spacing preserved approximately"
+    },
+    {
+      "book": "Stake",
+      "url": "https://stake.com/policies/sportsbook",
+      "quote": "Ice Hockey\nSettlement and cancellation rule\nAll markets (except period, overtime and penalty shootout markets) are considered for regular time only unless it is mentioned in the market.\nIf a match is interrupted and continued within 48h after initial start-time, all open bets will be settled with the final result. Otherwise all undecided bets are considered void.\nIn the event of a game being decided by a penalty shootout, then one goal will be added to the winning team\u2019s score and the game total for settlement purposes. This applies to all markets including overtime and penalty shootout.\n"
+    }
+  ],
+  "oddy": [
+    {
+      "event": 1,
+      "url": "https://getoddy.com/nhl/games/sharks-penguins-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nSan Jose Sharks @ Pittsburgh Penguins odds \u00b7 Dec 6, 3:10 PM ET\nBest price on the Sharks is +126 at FanDuel; best on the Penguins is -127 at Novig (after fees). Best and worst sportsbook are $12 apart on a $100 bet.\nMoneyline\nBook\nSan Jose Sharks ML\nPittsburgh Penguins ML\nFanDuel\n+126 \u00b7 best\n-150\nNovig (after fees)\n+125\n-127 \u00b7 best\nProphetX (after fees)\n+121\n-135\nFanatics\n+120\n-145\nCaesars\n+120\n-141\ntheScore Bet\n+120\n-140\nHard Rock\n+120\n-140\nBetRivers\n+118\n-139\nBally Bet\n+118\n-139\nbetPARX\n+118\n-139\nBetMGM\n+118\n-145\nPolymarket (after fees)\n+116\n-143\nDraftKings\n+114\n-135\nKalshi (after fees)\n+114\n-143\nSpread\nBest spread price: San Jose Sharks +1.5 is -190 at BetMGM, Pittsburgh Penguins -1.5 is +182 at Novig (after fees). Best and worst sportsbook are $15 apart on a $100 bet.\nBook\nSan Jose Sharks +1.5\nPittsburgh Penguins -1.5\nBetMGM\n-190 \u00b7 best\n+155\nNovig (after fees)\n-199\n+182 \u00b7 best\nFanDuel\n-200\n+160\ntheScore Bet\n-200\n+165\nDraftKings\n-205\n+170\nFanatics\n-205\n+165\nCaesars\n-205\n+170\nKalshi (after fees)\n-208\n+174\nProphetX (after fees)\n-209\n+176\nHard Rock\n-210\n+160\nPolymarket (after fees)\n-216\n+166\nBetRivers\n-220\n+170\nBally Bet\n-220\n+170\nbetPARX\n-220\n+170\nTotal 6.5\nBest total price: Over 6.5 is -117 at Novig (after fees), Under 6.5 is +111 at Novig (after fees). Best and worst sportsbook are $9 apart on a $100 bet.\nBook\nOver 6.5\nUnder 6.5\nNovig (after fees)\n-117 \u00b7 best\n+111 \u00b7 best\nProphetX (after fees)\n-119\n+108\nCaesars\n-121\n-103\nDraftKings\n-122\n+102\nFanatics\n-125\n+105\ntheScore Bet\n-125\n+105\nBetMGM\n-125\n+105\nPolymarket (after fees)\n-125\n+101\nKalshi (after fees)\n-126\n+101\nBetRivers\n-129\n+104\nBally Bet\n-129\n+104\nbetPARX\n-129\n+104\nFanDuel\n-130\n+106\nHard Rock\n-130\n+105",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    },
+    {
+      "event": 2,
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nNashville Predators @ St Louis Blues odds \u00b7 Dec 6, 5:10 PM ET\nBest price on the Predators is +138 at Novig (after fees); best on the Blues is -147 at Novig (after fees). Best and worst sportsbook are $13 apart on a $100 bet.\nMoneyline\nBook\nNashville Predators ML\nSt Louis Blues ML\nNovig (after fees)\n+138 \u00b7 best\n-147 \u00b7 best\nBetRivers\n+138 \u00b7 best\n-165\nBally Bet\n+138 \u00b7 best\n-165\nbetPARX\n+138 \u00b7 best\n-165\nProphetX (after fees)\n+135\n-149\ntheScore Bet\n+135\n-155\nCaesars\n+131\n-154\nDraftKings\n+130\n-155\nFanatics\n+130\n-155\nFanDuel\n+130\n-156\nHard Rock\n+130\n-150\nPolymarket (after fees)\n+129\n-160\nKalshi (after fees)\n+129\n-155\nBetMGM\n+125\n-150\nSpread\nBest spread price: Nashville Predators +1.5 is -180 at theScore Bet, St Louis Blues -1.5 is +170 at ProphetX (after fees). Best and worst sportsbook are $14 apart on a $100 bet.\nBook\nNashville Predators +1.5\nSt Louis Blues -1.5\ntheScore Bet\n-180 \u00b7 best\n+150\nBetRivers\n-186\n+150\nBally Bet\n-186\n+150\nbetPARX\n-186\n+150\nProphetX (after fees)\n-188\n+170 \u00b7 best\nNovig (after fees)\n-190\n+170\nBetMGM\n-190\n+155\nDraftKings\n-192\n+160\nCaesars\n-197\n+164\nPolymarket (after fees)\n-200\n+159\nKalshi (after fees)\n-200\n+166\nFanatics\n-200\n+160\nFanDuel\n-205\n+164\nHard Rock\n-210\n+160\nTotal 5.5\nBest total price: Over 5.5 is -125 at Novig (after fees), Under 5.5 is +118 at Bally Bet. Best and worst sportsbook are $13 apart on a $100 bet.\nBook\nOver 5.5\nUnder 5.5\nNovig (after fees)\n-125 \u00b7 best\n+117\ntheScore Bet\n-130\n+110\nHard Rock\n-130\n+105\nDraftKings\n-135\n+114\nFanatics\n-135\n+110\nPolymarket (after fees)\n-136\n+110\nBally Bet\n-148\n+118 \u00b7 best\nCaesars\n-150\n+112",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    },
+    {
+      "event": 3,
+      "url": "https://getoddy.com/nhl/games/senators-canadiens-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nOttawa Senators @ Montr\u00e9al Canadiens odds \u00b7 Dec 6, 7:10 PM ET\nBest price on the Senators is +111 at Novig (after fees); best on the Canadiens is -113 at Novig (after fees). Best and worst sportsbook are $5 apart on a $100 bet.\nMoneyline\nBook\nOttawa Senators ML\nMontr\u00e9al Canadiens ML\nNovig (after fees)\n+111 \u00b7 best\n-113 \u00b7 best\nProphetX (after fees)\n+107\n-114\nDraftKings\n+105\n-125\nFanatics\n+105\n-125\nCaesars\n+105\n-124\ntheScore Bet\n+105\n-125\nBetMGM\n+105\n-125\nPolymarket (after fees)\n+101\n-121\nKalshi (after fees)\n+101\n-121\nFanDuel\n+100\n-120\nBally Bet\n+100\n-120\nBetRivers\n+100\n-120\nbetPARX\n+100\n-120\nHard Rock\n+100\n-120\nSpread\nBest spread price: Ottawa Senators +1.5 is -225 at BetMGM, Montr\u00e9al Canadiens -1.5 is +208 at Novig (after fees). Best and worst sportsbook are $25 apart on a $100 bet.\nBook\nOttawa Senators +1.5\nMontr\u00e9al Canadiens -1.5\nBetMGM\n-225 \u00b7 best\n+185\nNovig (after fees)\n-228\n+208 \u00b7 best\nPolymarket (after fees)\n-239\n+199\nKalshi (after fees)\n-239\n+199\nProphetX (after fees)\n-245\n+206\nDraftKings\n-245\n+200\nCaesars\n-245\n+200\nFanDuel\n-250\n+194\ntheScore Bet\n-250\n+185\nHard Rock\n-250\n+180\nFanatics\n-255\n+200\nBally Bet\n-265\n+205\nBetRivers\n-265\n+205\nbetPARX\n-265\n+205\nTotal 6.5\nBest total price: Over 6.5 is +110 at DraftKings, Under 6.5 is -120 at Hard Rock. Best and worst sportsbook are $12 apart on a $100 bet.\nBook\nOver 6.5\nUnder 6.5\nDraftKings\n+110 \u00b7 best\n-130\nFanatics\n+110 \u00b7 best\n-135\nPolymarket (after fees)\n+109\n-136\nKalshi (after fees)\n+109\n-136\nFanDuel\n+108\n-132\ntheScore Bet\n+105\n-125\nBally Bet\n+102\n-129\nBetRivers\n+102\n-129\nbetPARX\n+102\n-129\nHard Rock\n+100\n-120 \u00b7 best\nCaesars\n-102\n-132",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    },
+    {
+      "event": 4,
+      "url": "https://getoddy.com/nhl/games/oilers-blackhawks-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nEdmonton Oilers @ Chicago Blackhawks odds \u00b7 Dec 6, 7:10 PM ET\nBest price on the Oilers is -194 at Novig (after fees); best on the Blackhawks is +190 at Novig (after fees). Best and worst sportsbook are $15 apart on a $100 bet.\nMoneyline\nBook\nEdmonton Oilers ML\nChicago Blackhawks ML\nNovig (after fees)\n-194 \u00b7 best\n+190 \u00b7 best\nProphetX (after fees)\n-202\n+184\nDraftKings\n-205\n+170\nCaesars\n-205\n+170\nPolymarket (after fees)\n-208\n+174\ntheScore Bet\n-210\n+175\nBetMGM\n-210\n+170\nFanatics\n-215\n+175\nFanDuel\n-215\n+176\nKalshi (after fees)\n-217\n+174\nHard Rock\n-220\n+175\nbetPARX\n-225\n+185\nBetRivers\n-225\n+185\nBally Bet\n-225\n+185\nSpread\nBest spread price: Edmonton Oilers -1.5 is +133 at Novig (after fees), Chicago Blackhawks +1.5 is -140 at BetMGM. Best and worst sportsbook are $10 apart on a $100 bet.\nBook\nEdmonton Oilers -1.5\nChicago Blackhawks +1.5\nNovig (after fees)\n+133 \u00b7 best\n-141\nProphetX (after fees)\n+126\n-145\nPolymarket (after fees)\n+124\n-154\nKalshi (after fees)\n+124\n-148\nDraftKings\n+124\n-148\nFanDuel\n+124\n-152\nCaesars\n+123\n-145\nFanatics\n+120\n-145\ntheScore Bet\n+120\n-145\nBetMGM\n+115\n-140 \u00b7 best\nHard Rock\n+115\n-145\nbetPARX\n+114\n-141\nBetRivers\n+114\n-141\nBally Bet\n+114\n-141\nTotal 6.5\nBest total price: Over 6.5 is +115 at theScore Bet, Under 6.5 is -127 at Caesars. Best and worst sportsbook are $20 apart on a $100 bet.\nBook\nOver 6.5\nUnder 6.5\ntheScore Bet\n+115 \u00b7 best\n-135\nbetPARX\n+114\n-141\nBally Bet\n+114\n-141\nPolymarket (after fees)\n+114\n-136\nKalshi (after fees)\n+114\n-136\nFanDuel\n+112\n-138\nDraftKings\n+110\n-130\nFanatics\n+110\n-135\nHard Rock\n+105\n-130\nCaesars\n-105\n-127 \u00b7 best",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    },
+    {
+      "event": 5,
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nWinnipeg Jets @ Anaheim Ducks odds \u00b7 Dec 6, 8:10 PM ET\nBest price on the Jets is +130 at Novig (after fees); best on the Ducks is -133 at Novig (after fees). Best and worst sportsbook are $6 apart on a $100 bet.\nMoneyline\nBook\nWinnipeg Jets ML\nAnaheim Ducks ML\nNovig (after fees)\n+130 \u00b7 best\n-133 \u00b7 best\nPolymarket (after fees)\n+124\n-148\nCaesars\n+121\n-143\nDraftKings\n+120\n-142\nKalshi (after fees)\n+118\n-144\nBetRivers\n+117\n-139\nbetPARX\n+117\n-139\nBally Bet\n+117\n-139\nFanDuel\n+116\n-140\nFanatics\n+115\n-140\ntheScore Bet\n+115\n-135\nBetMGM\n+115\n-140\nHard Rock\n+115\n-135\nSpread\nBest spread price: Winnipeg Jets +1.5 is -194 at Novig (after fees), Anaheim Ducks -1.5 is +174 at Novig (after fees). Best and worst sportsbook are $12 apart on a $100 bet.\nBook\nWinnipeg Jets +1.5\nAnaheim Ducks -1.5\nNovig (after fees)\n-194 \u00b7 best\n+174 \u00b7 best\nCaesars\n-200\n+169\ntheScore Bet\n-200\n+165\nBetMGM\n-200\n+165\nDraftKings\n-205\n+170\nPolymarket (after fees)\n-208\n+166\nKalshi (after fees)\n-208\n+169\nHard Rock\n-210\n+160\nFanatics\n-215\n+170\nFanDuel\n-215\n+172\nBetRivers\n-220\n+170\nbetPARX\n-220\n+170\nBally Bet\n-220\n+170\nTotal 6.5\nBest total price: Over 6.5 is -132 at Polymarket (after fees), Under 6.5 is +115 at theScore Bet. Best and worst sportsbook are $7 apart on a $100 bet.\nBook\nOver 6.5\nUnder 6.5\nPolymarket (after fees)\n-132 \u00b7 best\n+108\nFanDuel\n-132\n+108\nDraftKings\n-135\n+114\nFanatics\n-135\n+110\ntheScore Bet\n-135\n+115 \u00b7 best\nBetMGM\n-135\n+110\nKalshi (after fees)\n-136\n+109\nCaesars\n-137\n+111\nBetRivers\n-139\n+112\nbetPARX\n-139\n+112\nBally Bet\n-139\n+112\nHard Rock\n-145\n+115 \u00b7 best",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    },
+    {
+      "event": 6,
+      "url": "https://getoddy.com/nhl/games/sabres-kraken-2026-12-06",
+      "observedAt": "2026-12-06T03:34:29Z",
+      "text": "Every book\u2019s price, game by game (as of Dec 5, 10:31 PM ET)\nBuffalo Sabres @ Seattle Kraken odds \u00b7 Dec 6, 8:10 PM ET\nBest price on the Sabres is -144 at Novig (after fees); best on the Kraken is +135 at Novig (after fees). Best and worst sportsbook are $10 apart on a $100 bet.\nMoneyline\nBook\nBuffalo Sabres ML\nSeattle Kraken ML\nNovig (after fees)\n-144 \u00b7 best\n+135 \u00b7 best\ntheScore Bet\n-145\n+125\nHard Rock\n-150\n+130\nCaesars\n-152\n+128\nPolymarket (after fees)\n-154\n+129\nKalshi (after fees)\n-155\n+124\nDraftKings\n-155\n+130\nFanatics\n-155\n+130\nbetPARX\n-155\n+128\nBally Bet\n-155\n+128\nBetRivers\n-155\n+128\nBetMGM\n-160\n+135 \u00b7 best\nFanDuel\n-162\n+134\nSpread\nBest spread price: Buffalo Sabres -1.5 is +160 at Novig (after fees), Seattle Kraken +1.5 is -175 at BetMGM. Best and worst sportsbook are $20 apart on a $100 bet.\nBook\nBuffalo Sabres -1.5\nSeattle Kraken +1.5\nNovig (after fees)\n+160 \u00b7 best\n-182\nFanatics\n+160 \u00b7 best\n-200\nFanDuel\n+160 \u00b7 best\n-200\ntheScore Bet\n+160 \u00b7 best\n-190\nbetPARX\n+160 \u00b7 best\n-200\nBally Bet\n+160 \u00b7 best\n-200\nBetRivers\n+160 \u00b7 best\n-200\nKalshi (after fees)\n+159\n-191\nCaesars\n+155\n-190\nDraftKings\n+154\n-185\nPolymarket (after fees)\n+152\n-191\nBetMGM\n+145\n-175 \u00b7 best\nHard Rock\n+140\n-185\nTotal 6.5\nBest total price: Over 6.5 is -104 at Novig (after fees), Under 6.5 is -104 at Novig (after fees). Best and worst sportsbook are $4 apart on a $100 bet.\nBook\nOver 6.5\nUnder 6.5\nNovig (after fees)\n-104 \u00b7 best\n-104 \u00b7 best\nFanDuel\n-108\n-112\nDraftKings\n-110\n-110\nFanatics\n-110\n-110\ntheScore Bet\n-110\n-110\nBetMGM\n-110\n-110\nHard Rock\n-110\n-110\nPolymarket (after fees)\n-111\n-111\nKalshi (after fees)\n-112\n-112\nCaesars\n-112\n-112\nbetPARX\n-113\n-110\nBally Bet\n-113\n-110\nBetRivers\n-113\n-110",
+      "reportedAsOf": "Dec 5, 10:31 PM ET",
+      "reportedAsOfUTC": "2026-12-06T03:31:00Z"
+    }
+  ],
+  "facts": [
+    {
+      "event": 1,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892871",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"70.8\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"77.8\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"20.9\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"18.7\",\"label\":\"Power Play Percentage\"}"
+      ]
+    },
+    {
+      "event": 2,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892872",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"90.1\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"81.6\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"21.8\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"22.7\",\"label\":\"Power Play Percentage\"}"
+      ]
+    },
+    {
+      "event": 3,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892873",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"78.0\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"77.7\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"11.4\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"12.3\",\"label\":\"Power Play Percentage\"}"
+      ]
+    },
+    {
+      "event": 4,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892874",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"79.0\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"80.4\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"29.8\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"24.4\",\"label\":\"Power Play Percentage\"}",
+        "\"displayName\":\"Connor Bedard\"",
+        "\"displayName\":\"Zach Hyman\""
+      ]
+    },
+    {
+      "event": 5,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892875",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"75.0\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"77.2\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"22.6\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"34.7\",\"label\":\"Power Play Percentage\"}"
+      ]
+    },
+    {
+      "event": 6,
+      "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event=401892876",
+      "literalExcerpts": [
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"72.8\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"penaltyKillPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"67.5\",\"label\":\"Penalty Kill Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"16.9\",\"label\":\"Power Play Percentage\"}",
+        "{\"name\":\"powerPlayPct\",\"abbreviation\":\"PCT\",\"displayValue\":\"18.1\",\"label\":\"Power Play Percentage\"}",
+        "\"displayName\":\"Philipp Grubauer\"",
+        "\"displayName\":\"Philipp Grubauer\""
+      ]
+    }
+  ]
+}
