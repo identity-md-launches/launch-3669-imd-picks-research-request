@@ -1,0 +1,55 @@
+scale 1.640256936560193
+===== SJ at PIT
+ last game SJ ('401892855', [('Yaroslav Askarov', '60:00')])
+ last game PIT ('401892862', [('Arturs Silovs', '58:06')])
+  SJ 5v5 xGF% 0.462 GP 32 goalie GSAx(raw): [('Yaroslav Askarov', 0.3, 21), ('Alex Nedeljkovic', -4.0, 12)]
+  PIT 5v5 xGF% 0.527 GP 28 goalie GSAx(raw): [('Arturs Silovs', -3.8, 17), ('Sergei Murashov', -3.6, 11)]
+  Yaroslav Askarov       vs Arturs Silovs        xg 3.04-3.59 reg_home=0.506 reg_away=0.339 reg_tie=0.155 ml_home=0.591 ml_away=0.409 home_-1.5=0.351 away_-1.5=0.208 over_5.5=0.649 over_6.5=0.541 home_tt_o2.5=0.735 away_tt_o2.5=0.624
+  Yaroslav Askarov       vs Sergei Murashov      xg 3.03-3.59 reg_home=0.506 reg_away=0.339 reg_tie=0.155 ml_home=0.592 ml_away=0.408 home_-1.5=0.351 away_-1.5=0.208 over_5.5=0.648 over_6.5=0.540 home_tt_o2.5=0.735 away_tt_o2.5=0.624
+  Alex Nedeljkovic       vs Arturs Silovs        xg 3.04-3.68 reg_home=0.519 reg_away=0.328 reg_tie=0.153 ml_home=0.604 ml_away=0.396 home_-1.5=0.364 away_-1.5=0.200 over_5.5=0.661 over_6.5=0.553 home_tt_o2.5=0.748 away_tt_o2.5=0.623
+  Alex Nedeljkovic       vs Sergei Murashov      xg 3.03-3.68 reg_home=0.520 reg_away=0.327 reg_tie=0.153 ml_home=0.605 ml_away=0.395 home_-1.5=0.365 away_-1.5=0.199 over_5.5=0.660 over_6.5=0.553 home_tt_o2.5=0.748 away_tt_o2.5=0.622
+===== NSH at STL
+ last game NSH ('401892861', [('Juuse Saros', '58:51')])
+ last game STL ('401892856', [('Joel Hofer', '60:00')])
+  NSH 5v5 xGF% 0.481 GP 28 goalie GSAx(raw): [('Juuse Saros', 10.0, 21), ('Justus Annunen', -0.7, 8)]
+  STL 5v5 xGF% 0.496 GP 29 goalie GSAx(raw): [('Joel Hofer', 13.8, 21), ('Jordan Binnington', -10.2, 8)]
+  Juuse Saros            vs Joel Hofer           xg 2.52-3.11 reg_home=0.514 reg_away=0.319 reg_tie=0.167 ml_home=0.607 ml_away=0.393 home_-1.5=0.345 away_-1.5=0.183 over_5.5=0.493 over_6.5=0.382 home_tt_o2.5=0.657 away_tt_o2.5=0.515
+  Juuse Saros            vs Jordan Binnington    xg 2.99-3.11 reg_home=0.436 reg_away=0.399 reg_tie=0.165 ml_home=0.521 ml_away=0.479 home_-1.5=0.283 away_-1.5=0.251 over_5.5=0.572 over_6.5=0.461 home_tt_o2.5=0.650 away_tt_o2.5=0.624
+  Justus Annunen         vs Joel Hofer           xg 2.52-3.33 reg_home=0.549 reg_away=0.291 reg_tie=0.161 ml_home=0.642 ml_away=0.358 home_-1.5=0.381 away_-1.5=0.164 over_5.5=0.529 over_6.5=0.416 home_tt_o2.5=0.697 away_tt_o2.5=0.511
+  Justus Annunen         vs Jordan Binnington    xg 2.99-3.33 reg_home=0.471 reg_away=0.368 reg_tie=0.161 ml_home=0.557 ml_away=0.443 home_-1.5=0.316 away_-1.5=0.228 over_5.5=0.605 over_6.5=0.495 home_tt_o2.5=0.691 away_tt_o2.5=0.620
+===== OTT at MTL
+ last game OTT ('401892844', [('Linus Ullmark', '59:51')])
+ last game MTL ('401892860', [('Jacob Fowler', '60:00')])
+  OTT 5v5 xGF% 0.552 GP 30 goalie GSAx(raw): [('Linus Ullmark', 9.8, 17), ('Samuel Ersson', -4.9, 12)]
+  MTL 5v5 xGF% 0.519 GP 30 goalie GSAx(raw): [('Jacob Fowler', 13.0, 19), ('Jakub Dobes', -7.0, 11)]
+  Linus Ullmark          vs Jacob Fowler         xg 2.76-2.47 reg_home=0.362 reg_away=0.460 reg_tie=0.178 ml_home=0.445 ml_away=0.555 home_-1.5=0.211 away_-1.5=0.291 over_5.5=0.424 over_6.5=0.319 home_tt_o2.5=0.511 away_tt_o2.5=0.583
+  Linus Ullmark          vs Jakub Dobes          xg 3.16-2.47 reg_home=0.305 reg_away=0.529 reg_tie=0.166 ml_home=0.377 ml_away=0.623 home_-1.5=0.172 away_-1.5=0.359 over_5.5=0.493 over_6.5=0.382 home_tt_o2.5=0.503 away_tt_o2.5=0.667
+  Samuel Ersson          vs Jacob Fowler         xg 2.76-2.76 reg_home=0.413 reg_away=0.412 reg_tie=0.174 ml_home=0.501 ml_away=0.499 home_-1.5=0.256 away_-1.5=0.255 over_5.5=0.475 over_6.5=0.367 home_tt_o2.5=0.580 away_tt_o2.5=0.579
+  Samuel Ersson          vs Jakub Dobes          xg 3.16-2.76 reg_home=0.354 reg_away=0.481 reg_tie=0.166 ml_home=0.430 ml_away=0.570 home_-1.5=0.212 away_-1.5=0.319 over_5.5=0.542 over_6.5=0.431 home_tt_o2.5=0.573 away_tt_o2.5=0.663
+===== EDM at CHI
+ last game EDM ('401892851', [('Devon Levi', '60:00')])
+ last game CHI ('401892856', [('Drew Commesso', '58:56')])
+  EDM 5v5 xGF% 0.474 GP 31 goalie GSAx(raw): [('Devon Levi', 1.1, 17), ('Tristan Jarry', 0.8, 12)]
+  CHI 5v5 xGF% 0.419 GP 30 goalie GSAx(raw): [('Spencer Knight', -0.1, 23), ('Drew Commesso', 4.1, 4)]
+  Devon Levi             vs Spencer Knight       xg 3.59-2.37 reg_home=0.238 reg_away=0.613 reg_tie=0.149 ml_home=0.296 ml_away=0.704 home_-1.5=0.127 away_-1.5=0.446 over_5.5=0.547 over_6.5=0.431 home_tt_o2.5=0.469 away_tt_o2.5=0.741
+  Devon Levi             vs Drew Commesso        xg 3.50-2.37 reg_home=0.247 reg_away=0.601 reg_tie=0.153 ml_home=0.307 ml_away=0.693 home_-1.5=0.133 away_-1.5=0.432 over_5.5=0.534 over_6.5=0.418 home_tt_o2.5=0.471 away_tt_o2.5=0.728
+  Tristan Jarry          vs Spencer Knight       xg 3.59-2.38 reg_home=0.239 reg_away=0.612 reg_tie=0.149 ml_home=0.297 ml_away=0.703 home_-1.5=0.128 away_-1.5=0.445 over_5.5=0.548 over_6.5=0.432 home_tt_o2.5=0.471 away_tt_o2.5=0.741
+  Tristan Jarry          vs Drew Commesso        xg 3.50-2.38 reg_home=0.248 reg_away=0.599 reg_tie=0.153 ml_home=0.308 ml_away=0.692 home_-1.5=0.134 away_-1.5=0.431 over_5.5=0.535 over_6.5=0.419 home_tt_o2.5=0.473 away_tt_o2.5=0.728
+===== WPG at ANA
+ last game WPG ('401892842', [('Stuart Skinner', '64:52')])
+ last game ANA ('401892858', [('Lukas Dostal', '60:00')])
+  WPG 5v5 xGF% 0.491 GP 30 goalie GSAx(raw): [('Stuart Skinner', 0.4, 21), ('Nico Daws', -0.1, 11)]
+  ANA 5v5 xGF% 0.461 GP 30 goalie GSAx(raw): [('Lukas Dostal', -10.1, 16), ('Ville Husso', -3.3, 9)]
+  Stuart Skinner         vs Lukas Dostal         xg 3.46-3.74 reg_home=0.465 reg_away=0.384 reg_tie=0.151 ml_home=0.544 ml_away=0.456 home_-1.5=0.319 away_-1.5=0.250 over_5.5=0.724 over_6.5=0.624 home_tt_o2.5=0.752 away_tt_o2.5=0.703
+  Stuart Skinner         vs Ville Husso          xg 3.33-3.74 reg_home=0.485 reg_away=0.364 reg_tie=0.152 ml_home=0.566 ml_away=0.434 home_-1.5=0.336 away_-1.5=0.232 over_5.5=0.707 over_6.5=0.605 home_tt_o2.5=0.754 away_tt_o2.5=0.679
+  Nico Daws              vs Lukas Dostal         xg 3.46-3.75 reg_home=0.466 reg_away=0.383 reg_tie=0.151 ml_home=0.545 ml_away=0.455 home_-1.5=0.321 away_-1.5=0.249 over_5.5=0.725 over_6.5=0.626 home_tt_o2.5=0.753 away_tt_o2.5=0.703
+  Nico Daws              vs Ville Husso          xg 3.33-3.75 reg_home=0.486 reg_away=0.363 reg_tie=0.151 ml_home=0.567 ml_away=0.433 home_-1.5=0.337 away_-1.5=0.231 over_5.5=0.708 over_6.5=0.607 home_tt_o2.5=0.755 away_tt_o2.5=0.679
+===== BUF at SEA
+ last game BUF ('401892857', [('Colten Ellis', '60:00')])
+ last game SEA ('401892858', [('Joey Daccord', '59:37')])
+  BUF 5v5 xGF% 0.484 GP 29 goalie GSAx(raw): [('Ukko-Pekka Luukkonen', 2.2, 17), ('Colten Ellis', 0.6, 10)]
+  SEA 5v5 xGF% 0.448 GP 27 goalie GSAx(raw): [('Joey Daccord', -3.3, 17), ('Philipp Grubauer', 0.2, 15)]
+  Ukko-Pekka Luukkonen   vs Joey Daccord         xg 3.21-3.36 reg_home=0.444 reg_away=0.397 reg_tie=0.159 ml_home=0.526 ml_away=0.474 home_-1.5=0.295 away_-1.5=0.254 over_5.5=0.641 over_6.5=0.533 home_tt_o2.5=0.694 away_tt_o2.5=0.662
+  Ukko-Pekka Luukkonen   vs Philipp Grubauer     xg 3.14-3.36 reg_home=0.455 reg_away=0.386 reg_tie=0.159 ml_home=0.538 ml_away=0.462 home_-1.5=0.303 away_-1.5=0.245 over_5.5=0.631 over_6.5=0.522 home_tt_o2.5=0.695 away_tt_o2.5=0.649
+  Colten Ellis           vs Joey Daccord         xg 3.21-3.39 reg_home=0.449 reg_away=0.393 reg_tie=0.158 ml_home=0.531 ml_away=0.469 home_-1.5=0.299 away_-1.5=0.251 over_5.5=0.645 over_6.5=0.538 home_tt_o2.5=0.699 away_tt_o2.5=0.662
+  Colten Ellis           vs Philipp Grubauer     xg 3.14-3.39 reg_home=0.460 reg_away=0.382 reg_tie=0.159 ml_home=0.543 ml_away=0.457 home_-1.5=0.308 away_-1.5=0.241 over_5.5=0.635 over_6.5=0.527 home_tt_o2.5=0.700 away_tt_o2.5=0.648
