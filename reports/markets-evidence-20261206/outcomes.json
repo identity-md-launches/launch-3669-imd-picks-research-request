@@ -1,0 +1,1093 @@
+{
+  "scope": "Stage 2 markets only; six NHL events",
+  "observations_utc": [
+    "2026-12-06T03:22:30Z",
+    "2026-12-06T03:26:23Z"
+  ],
+  "all_prices_executable": false,
+  "probability_source": "../specialist-stats.md",
+  "sources": {
+    "S1": {
+      "book": "Stake",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "published_quote_utc": null,
+      "quality": "Bookmaker page rendered by web tool; update time and executable availability unverified",
+      "notes": "Single rendered snapshot: PIT 1.69 / SJ 2.13; O5.5 1.47 / U5.5 2.55. Search index and other renders differed; no authenticated movement series.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S2": {
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-06T03:10:00Z",
+      "quality": "Secondary published snapshot; no direct book confirmation",
+      "notes": "Page reports Dec 5 10:10 PM ET; ML NSH +130 / STL -155. Current displayed main total is 5.5, not 6.5.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S2h": {
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-05T16:52:00Z",
+      "quality": "Older search-index snapshot only; historical, not current",
+      "notes": "Search extract reports Dec 5 11:52 AM ET: O6.5 +110 / U6.5 -130. Later page shows a different total. Not a current 6.5 quote.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S3": {
+      "book": "DraftKings (reported by StatsBench)",
+      "url": "https://blog.statsbench.com/senators-vs-canadiens-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:49:00Z",
+      "quality": "Secondary indexed odds table; date inferred from Dec 5 article and 5:49 PM ET update",
+      "notes": "OTT +100 / MTL -120; O6.5 +110 / U6.5 -130; all from the DraftKings row. Full table observed in search extract; article opened separately.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S4": {
+      "book": "FanDuel (reported by StatsBench; indexed FanDuel Research corroboration)",
+      "url": "https://blog.statsbench.com/oilers-vs-blackhawks-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:35:00Z",
+      "quality": "Secondary indexed odds table; date inferred from Dec 5 article and 5:35 PM ET update; direct live odds not observed",
+      "corroborating_url": "https://www.fanduel.com/research/oilers-vs-blackhawks-prediction-nhl-odds-12-6-2026",
+      "notes": "FanDuel row: EDM -210 / CHI +172; EDM -1.5 +128 / CHI +1.5 -158. FanDuel Research search extract agrees; article open failed.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S5": {
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "published_quote_utc": "2026-12-05T22:05:00Z",
+      "quality": "Secondary published snapshot; no direct book confirmation",
+      "notes": "Dec 5 5:05 PM ET: WPG +120 / ANA -142; O6.5 -135 / U6.5 +114.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    },
+    "S6": {
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/sabres-kraken-2026-12-06",
+      "published_quote_utc": "2026-12-06T01:25:00Z",
+      "quality": "Secondary published snapshot; no direct book confirmation",
+      "notes": "Dec 5 8:25 PM ET: BUF -155 / SEA +130. Page showed 6.5 at -110/-110; no 5.5 quote observed.",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ]
+    }
+  },
+  "outcomes": [
+    {
+      "event": 1,
+      "market": "moneyline",
+      "outcome": "PIT ML",
+      "role": "primary",
+      "p": 0.58,
+      "p_interval": [
+        0.5,
+        0.63
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "MODERATE",
+      "risk": "HIGH",
+      "decimal_odds": 1.69,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S1",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.58,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.42
+      },
+      "implied_probability": 0.591715976331361,
+      "diagnostic_ev": -0.01980000000000015,
+      "diagnostic_ev_interval": [
+        -0.15500000000000003,
+        0.06469999999999998
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "Stake",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "explicit market label"
+    },
+    {
+      "event": 1,
+      "market": "moneyline",
+      "outcome": "SJ ML",
+      "role": "comparison only",
+      "p": 0.42,
+      "p_interval": [
+        0.37,
+        0.5
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "MODERATE",
+      "risk": "HIGH",
+      "decimal_odds": 2.13,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S1",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.42,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.58
+      },
+      "implied_probability": 0.4694835680751174,
+      "diagnostic_ev": -0.10539999999999994,
+      "diagnostic_ev_interval": [
+        -0.2119000000000001,
+        0.06499999999999995
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "Stake",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "explicit market label"
+    },
+    {
+      "event": 1,
+      "market": "total 5.5",
+      "outcome": "Over 5.5",
+      "role": "runner-up",
+      "p": 0.6,
+      "p_interval": [
+        0.52,
+        0.66
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.47,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S1",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.6,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.4
+      },
+      "implied_probability": 0.6802721088435374,
+      "diagnostic_ev": -0.118,
+      "diagnostic_ev_interval": [
+        -0.23560000000000003,
+        -0.029799999999999938
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "Stake",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "explicit market label"
+    },
+    {
+      "event": 1,
+      "market": "total 5.5",
+      "outcome": "Under 5.5",
+      "role": "comparison only",
+      "p": 0.4,
+      "p_interval": [
+        0.34,
+        0.48
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.55,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S1",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.4,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.6
+      },
+      "implied_probability": 0.3921568627450981,
+      "diagnostic_ev": 0.020000000000000018,
+      "diagnostic_ev_interval": [
+        -0.13300000000000012,
+        0.22399999999999998
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "Stake",
+      "url": "https://stake.com/sports/ice-hockey/usa/nhl/1796587200000-pittsburgh-penguins-san-jose-sharks",
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "explicit market label"
+    },
+    {
+      "event": 2,
+      "market": "moneyline",
+      "outcome": "STL ML",
+      "role": "primary",
+      "p": 0.59,
+      "p_interval": [
+        0.5,
+        0.64
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.6451612903225805,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S2",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.59,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.41
+      },
+      "implied_probability": 0.607843137254902,
+      "diagnostic_ev": -0.02935483870967759,
+      "diagnostic_ev_interval": [
+        -0.17741935483870974,
+        0.05290322580645146
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-06T03:10:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 2,
+      "market": "moneyline",
+      "outcome": "NSH ML",
+      "role": "comparison only",
+      "p": 0.41,
+      "p_interval": [
+        0.36,
+        0.5
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.3,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S2",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.41,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.59
+      },
+      "implied_probability": 0.4347826086956522,
+      "diagnostic_ev": -0.05700000000000005,
+      "diagnostic_ev_interval": [
+        -0.17200000000000004,
+        0.1499999999999999
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-06T03:10:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 2,
+      "market": "total 6.5",
+      "outcome": "Under 6.5",
+      "role": "runner-up",
+      "p": 0.6,
+      "p_interval": [
+        0.5,
+        0.62
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.7692307692307692,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S2h",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.6,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.4
+      },
+      "implied_probability": 0.5652173913043479,
+      "diagnostic_ev": 0.06153846153846154,
+      "diagnostic_ev_interval": [
+        -0.11538461538461542,
+        0.09692307692307689
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-05T16:52:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 2,
+      "market": "total 6.5",
+      "outcome": "Over 6.5",
+      "role": "comparison only",
+      "p": 0.4,
+      "p_interval": [
+        0.38,
+        0.5
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.1,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S2h",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.4,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.6
+      },
+      "implied_probability": 0.47619047619047616,
+      "diagnostic_ev": -0.15999999999999992,
+      "diagnostic_ev_interval": [
+        -0.20199999999999996,
+        0.050000000000000044
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/predators-blues-2026-12-06",
+      "published_quote_utc": "2026-12-05T16:52:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 3,
+      "market": "moneyline",
+      "outcome": "OTT ML",
+      "role": "primary",
+      "p": 0.58,
+      "p_interval": [
+        0.5,
+        0.62
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.0,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S3",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.58,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.42
+      },
+      "implied_probability": 0.5,
+      "diagnostic_ev": 0.15999999999999992,
+      "diagnostic_ev_interval": [
+        0.0,
+        0.24
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by StatsBench)",
+      "url": "https://blog.statsbench.com/senators-vs-canadiens-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:49:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 3,
+      "market": "moneyline",
+      "outcome": "MTL ML",
+      "role": "comparison only",
+      "p": 0.42,
+      "p_interval": [
+        0.38,
+        0.5
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.8333333333333335,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S3",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.42,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.58
+      },
+      "implied_probability": 0.5454545454545454,
+      "diagnostic_ev": -0.22999999999999987,
+      "diagnostic_ev_interval": [
+        -0.30333333333333323,
+        -0.08333333333333326
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by StatsBench)",
+      "url": "https://blog.statsbench.com/senators-vs-canadiens-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:49:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 3,
+      "market": "total 6.5",
+      "outcome": "Under 6.5",
+      "role": "runner-up",
+      "p": 0.64,
+      "p_interval": [
+        0.57,
+        0.68
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.7692307692307692,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S3",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.64,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.36
+      },
+      "implied_probability": 0.5652173913043479,
+      "diagnostic_ev": 0.13230769230769224,
+      "diagnostic_ev_interval": [
+        0.008461538461538298,
+        0.20307692307692315
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by StatsBench)",
+      "url": "https://blog.statsbench.com/senators-vs-canadiens-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:49:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 3,
+      "market": "total 6.5",
+      "outcome": "Over 6.5",
+      "role": "comparison only",
+      "p": 0.36,
+      "p_interval": [
+        0.32,
+        0.43
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.1,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S3",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.36,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.64
+      },
+      "implied_probability": 0.47619047619047616,
+      "diagnostic_ev": -0.244,
+      "diagnostic_ev_interval": [
+        -0.32800000000000007,
+        -0.09699999999999986
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by StatsBench)",
+      "url": "https://blog.statsbench.com/senators-vs-canadiens-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:49:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 4,
+      "market": "moneyline",
+      "outcome": "EDM ML",
+      "role": "primary",
+      "p": 0.68,
+      "p_interval": [
+        0.62,
+        0.72
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "MODERATE",
+      "risk": "MODERATE",
+      "decimal_odds": 1.4761904761904763,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S4",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.68,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.32
+      },
+      "implied_probability": 0.6774193548387096,
+      "diagnostic_ev": 0.003809523809523929,
+      "diagnostic_ev_interval": [
+        -0.0847619047619047,
+        0.06285714285714294
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "FanDuel (reported by StatsBench; indexed FanDuel Research corroboration)",
+      "url": "https://blog.statsbench.com/oilers-vs-blackhawks-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:35:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 4,
+      "market": "moneyline",
+      "outcome": "CHI ML",
+      "role": "comparison only",
+      "p": 0.32,
+      "p_interval": [
+        0.28,
+        0.38
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "MODERATE",
+      "risk": "HIGH",
+      "decimal_odds": 2.7199999999999998,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S4",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.32,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.68
+      },
+      "implied_probability": 0.36764705882352944,
+      "diagnostic_ev": -0.12960000000000016,
+      "diagnostic_ev_interval": [
+        -0.23839999999999995,
+        0.03359999999999985
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "FanDuel (reported by StatsBench; indexed FanDuel Research corroboration)",
+      "url": "https://blog.statsbench.com/oilers-vs-blackhawks-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:35:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 4,
+      "market": "puck line 1.5",
+      "outcome": "EDM -1.5",
+      "role": "runner-up",
+      "p": 0.42,
+      "p_interval": [
+        0.36,
+        0.46
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.2800000000000002,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S4",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.42,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.58
+      },
+      "implied_probability": 0.43859649122807015,
+      "diagnostic_ev": -0.04239999999999988,
+      "diagnostic_ev_interval": [
+        -0.17919999999999991,
+        0.04880000000000018
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "FanDuel (reported by StatsBench; indexed FanDuel Research corroboration)",
+      "url": "https://blog.statsbench.com/oilers-vs-blackhawks-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:35:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 4,
+      "market": "puck line 1.5",
+      "outcome": "CHI +1.5",
+      "role": "comparison only",
+      "p": 0.58,
+      "p_interval": [
+        0.54,
+        0.64
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.6329113924050633,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S4",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.58,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.42
+      },
+      "implied_probability": 0.6124031007751938,
+      "diagnostic_ev": -0.05291139240506315,
+      "diagnostic_ev_interval": [
+        -0.11822784810126574,
+        0.04506329113924057
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "FanDuel (reported by StatsBench; indexed FanDuel Research corroboration)",
+      "url": "https://blog.statsbench.com/oilers-vs-blackhawks-prediction-props-2026-12-06/",
+      "published_quote_utc": "2026-12-05T22:35:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "inherited provisional estimate; uncalibrated",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 5,
+      "market": "total 6.5",
+      "outcome": "Over 6.5",
+      "role": "primary",
+      "p": 0.58,
+      "p_interval": [
+        0.5,
+        0.63
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.7407407407407407,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S5",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.58,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.42
+      },
+      "implied_probability": 0.574468085106383,
+      "diagnostic_ev": 0.009629629629629433,
+      "diagnostic_ev_interval": [
+        -0.12962962962962965,
+        0.09666666666666668
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "published_quote_utc": "2026-12-05T22:05:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 5,
+      "market": "total 6.5",
+      "outcome": "Under 6.5",
+      "role": "comparison only",
+      "p": 0.42,
+      "p_interval": [
+        0.37,
+        0.5
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.1399999999999997,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S5",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.42,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.58
+      },
+      "implied_probability": 0.4672897196261683,
+      "diagnostic_ev": -0.10120000000000007,
+      "diagnostic_ev_interval": [
+        -0.20820000000000016,
+        0.06999999999999984
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "published_quote_utc": "2026-12-05T22:05:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 5,
+      "market": "moneyline",
+      "outcome": "ANA ML",
+      "role": "runner-up",
+      "p": 0.54,
+      "p_interval": [
+        0.45,
+        0.58
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.704225352112676,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S5",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.54,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.46
+      },
+      "implied_probability": 0.5867768595041323,
+      "diagnostic_ev": -0.07971830985915485,
+      "diagnostic_ev_interval": [
+        -0.2330985915492958,
+        -0.011549295774648027
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "published_quote_utc": "2026-12-05T22:05:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 5,
+      "market": "moneyline",
+      "outcome": "WPG ML",
+      "role": "comparison only",
+      "p": 0.46,
+      "p_interval": [
+        0.42,
+        0.55
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.2,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S5",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.46,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.54
+      },
+      "implied_probability": 0.45454545454545453,
+      "diagnostic_ev": 0.01200000000000001,
+      "diagnostic_ev_interval": [
+        -0.07599999999999985,
+        0.2100000000000002
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/jets-ducks-2026-12-06",
+      "published_quote_utc": "2026-12-05T22:05:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "disputed inputs; recalculation required",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 6,
+      "market": "total 5.5",
+      "outcome": "Over 5.5",
+      "role": "primary",
+      "p": 0.62,
+      "p_interval": [
+        0.54,
+        0.66
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": null,
+      "price_status": "not observed",
+      "source_id": null,
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.62,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.38
+      },
+      "implied_probability": null,
+      "diagnostic_ev": null,
+      "diagnostic_ev_interval": null,
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "not observed",
+      "url": null,
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "Seattle backup scenario unresolved; provisional",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 6,
+      "market": "total 5.5",
+      "outcome": "Under 5.5",
+      "role": "comparison only",
+      "p": 0.38,
+      "p_interval": [
+        0.34,
+        0.46
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": null,
+      "price_status": "not observed",
+      "source_id": null,
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.38,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.62
+      },
+      "implied_probability": null,
+      "diagnostic_ev": null,
+      "diagnostic_ev_interval": null,
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "not observed",
+      "url": null,
+      "published_quote_utc": null,
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "Seattle backup scenario unresolved; provisional",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 6,
+      "market": "moneyline",
+      "outcome": "BUF ML",
+      "role": "comparison only",
+      "p": 0.47,
+      "p_interval": [
+        0.43,
+        0.55
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 1.6451612903225805,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S6",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.47,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.53
+      },
+      "implied_probability": 0.607843137254902,
+      "diagnostic_ev": -0.22677419354838724,
+      "diagnostic_ev_interval": [
+        -0.29258064516129034,
+        -0.0951612903225807
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/sabres-kraken-2026-12-06",
+      "published_quote_utc": "2026-12-06T01:25:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "Seattle backup scenario unresolved; provisional",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    },
+    {
+      "event": 6,
+      "market": "moneyline",
+      "outcome": "SEA ML",
+      "role": "runner-up",
+      "p": 0.53,
+      "p_interval": [
+        0.45,
+        0.57
+      ],
+      "p_basis": "Stage 1 reported estimate; opposite side complemented",
+      "confidence": "LOW",
+      "risk": "HIGH",
+      "decimal_odds": 2.3,
+      "price_status": "published observation only; execution unverified",
+      "source_id": "S6",
+      "period": "full game including OT/shootout",
+      "settlement_states_conditional_on_normal_completion": {
+        "win": 0.53,
+        "halfWin": 0,
+        "push": 0,
+        "halfLoss": 0,
+        "loss": 0.47
+      },
+      "implied_probability": 0.4347826086956522,
+      "diagnostic_ev": 0.21899999999999986,
+      "diagnostic_ev_interval": [
+        0.03499999999999992,
+        0.31099999999999994
+      ],
+      "verdict": "NO BET",
+      "tier": "NO BET",
+      "book": "DraftKings (reported by Oddy)",
+      "url": "https://getoddy.com/nhl/games/sabres-kraken-2026-12-06",
+      "published_quote_utc": "2026-12-06T01:25:00Z",
+      "retrieval_window_utc": [
+        "2026-12-06T03:22:30Z",
+        "2026-12-06T03:26:23Z"
+      ],
+      "probability_status": "Seattle backup scenario unresolved; provisional",
+      "period_verification": "intended full-game category; individual bet-slip period not verified"
+    }
+  ]
+}

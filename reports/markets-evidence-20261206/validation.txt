@@ -1,0 +1,10 @@
+Checked UTC: 2026-12-06T03:32:32.117449+00:00
+Command: python3 reports/markets-evidence-20261206/validate.py
+Exit: 0
+
+PASS: 6 events; 12 paired markets; 24 outcomes; one primary and runner-up per event.
+PASS: probability complements/ranges, decimal conversions, implied probabilities and EV/ranges.
+PASS: settlement-state sums; same-source/book/time/period matching within every pair.
+PASS: two unobserved prices remain null; historical/disputed inputs labelled; all tiers NO BET.
+PASS: quote times precede observation cutoff; report numbers and local links consistent.
+LIMIT: no live-price verification, model backtest, independent review or source-truth certification.
